@@ -16,5 +16,6 @@
 | Plataforma paga (outro produto) | Essential R$ 297/mês | evolutionfoundation.com.br (print real) |
 
 Marcados ILUSTRATIVO no vídeo: o desenho das 2 conexões e o desenho do servidor.
-Voz: Kokoro `pm_alex` (local, grátis), velocidade 1.15 — provisória no lugar da MAI_03.
+Voz: Kokoro `pm_santa` (local, grátis), velocidade 1.20 (~185 palavras/min) — provisória no lugar da MAI_03.
+Testadas: pf_dora, pm_alex, pm_santa e 4 misturas; pm_santa teve a entonação mais variada (desvio 4,6 semitons vs 3,5 da pm_alex e 2,7 da pf_dora). Amostras em `amostras-voz/`.
 Para regerar: `python3 build.py` e depois o render do HyperFrames.
