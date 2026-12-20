@@ -1,0 +1,58 @@
+<template>
+<style>
+#root { position:absolute; inset:0; overflow:hidden; font-family:Inter, sans-serif; color:#f2fff8;
+  background: radial-gradient(120% 70% at 20% 15%, #0f3a2a 0%, #07120d 55%, #040906 100%); }
+.glow { position:absolute; width:900px; height:900px; left:-200px; top:120px; border-radius:50%;
+  background: radial-gradient(circle, rgba(0,255,167,.18) 0%, rgba(0,255,167,0) 65%); }
+.label { position:absolute; left:120px; top:300px; padding:10px 22px; border-radius:999px;
+  font-size:30px; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+  background:rgba(0,255,167,.14); color:#00ffa7; border:2px solid rgba(0,255,167,.5); }
+.label.warn { background:rgba(255,204,51,.14); color:#ffcc33; border-color:rgba(255,204,51,.55); }
+.num { position:absolute; left:120px; top:372px; font-weight:900; line-height:1; letter-spacing:-.04em;
+  color:#00ffa7; white-space:nowrap; transform-origin:0% 50%; }
+.num.warn { color:#ffcc33; }
+.num small { font-size:.38em; font-weight:700; letter-spacing:0; color:#f2fff8; margin-left:8px; }
+.title { position:absolute; left:120px; top:600px; width:660px; font-size:66px; font-weight:900;
+  line-height:1.05; letter-spacing:-.02em; }
+.proof { position:absolute; left:120px; top:790px; width:660px; height:380px; }
+.shot { width:660px; border-radius:22px; overflow:hidden; border:3px solid rgba(255,255,255,.85);
+  box-shadow:0 30px 80px rgba(0,0,0,.55); background:#fff; }
+.shot img { display:block; width:100%; height:auto; transform-origin:50% 30%; }
+.source { position:absolute; left:120px; top:1196px; font-size:28px; font-weight:400; opacity:.75; }
+.source b { font-weight:700; }
+.tag { position:absolute; right:-6px; top:-22px; padding:6px 14px; background:#ffcc33; color:#111;
+  font-size:28px; font-weight:900; letter-spacing:.06em; border-radius:8px; z-index:3; }
+.note { position:absolute; left:120px; top:1130px; font-size:34px; font-weight:700; color:#ffcc33; }
+.chips { display:flex; flex-wrap:wrap; gap:16px; }
+.chip { padding:14px 22px; border-radius:16px; font-size:34px; font-weight:700;
+  background:rgba(255,255,255,.08); border:2px solid rgba(255,255,255,.22); }
+.big { font-size:46px; font-weight:700; line-height:1.15; padding:28px 32px; border-radius:22px;
+  background:rgba(255,255,255,.07); border:2px solid rgba(255,255,255,.2); }
+
+#servidor-num { font-size:230px; }
+</style>
+<div id="root" data-composition-id="servidor" data-width="1080" data-height="1920">
+  <div class="glow" id="servidor-glow"></div>
+  <div class="label" id="servidor-label">Você precisa</div>
+  <div class="num" id="servidor-num"><span>1</span></div>
+  
+  <div class="title" id="servidor-title">servidor próprio</div>
+  <div class="proof" id="servidor-proof"><div class="tag">ILUSTRATIVO</div>
+<div style="display:flex;gap:30px;align-items:center">
+<svg id="servidor-svg" width="240" height="260" viewBox="0 0 240 260"><rect x="20" y="20" width="200" height="64" rx="12" fill="rgba(255,255,255,.1)" stroke="rgba(255,255,255,.4)" stroke-width="3"/><circle cx="52" cy="52" r="9" fill="#00ffa7"/><rect x="80" y="46" width="110" height="12" rx="6" fill="rgba(255,255,255,.35)"/><rect x="20" y="98" width="200" height="64" rx="12" fill="rgba(255,255,255,.1)" stroke="rgba(255,255,255,.4)" stroke-width="3"/><circle cx="52" cy="130" r="9" fill="#00ffa7"/><rect x="80" y="124" width="110" height="12" rx="6" fill="rgba(255,255,255,.35)"/><rect x="20" y="176" width="200" height="64" rx="12" fill="rgba(255,255,255,.1)" stroke="rgba(255,255,255,.4)" stroke-width="3"/><circle cx="52" cy="208" r="9" fill="#00ffa7"/><rect x="80" y="202" width="110" height="12" rx="6" fill="rgba(255,255,255,.35)"/></svg>
+<div class="chips" id="servidor-chips" style="flex-direction:column;align-items:flex-start"><div class="chip">Node.js 20+</div><div class="chip">PostgreSQL ou MySQL</div></div>
+</div></div>
+  <div class="source" id="servidor-source">Fonte: <b>README oficial · GitHub</b></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#servidor-label", {opacity:0, y:20}, {opacity:1, y:0, duration:.25, ease:"power3.out"}, .05);
+tl.fromTo("#servidor-num", {opacity:0, scale:.7}, {opacity:1, scale:1, duration:.4, ease:"back.out(1.8)"}, .1);
+tl.fromTo("#servidor-title", {opacity:0, y:30}, {opacity:1, y:0, duration:.3, ease:"power3.out"}, .3);
+tl.fromTo("#servidor-proof", {opacity:0, y:60}, {opacity:1, y:0, duration:.4, ease:"power3.out"}, .45);
+tl.fromTo("#servidor-source", {opacity:0}, {opacity:.75, duration:.3}, .6);
+tl.fromTo("#servidor-glow", {x:0, y:0}, {x:160, y:220, duration:4.40, ease:"none"}, 0);
+tl.fromTo("#servidor-title", {x:0}, {x:14, duration:3.70, ease:"none"}, .65);
+window.__timelines["servidor"] = tl;
+</script>
+</template>

@@ -1,0 +1,51 @@
+<template>
+<style>
+#root { position:absolute; inset:0; overflow:hidden; font-family:Inter, sans-serif; color:#f2fff8;
+  background: radial-gradient(120% 70% at 20% 15%, #0f3a2a 0%, #07120d 55%, #040906 100%); }
+.glow { position:absolute; width:900px; height:900px; left:-200px; top:120px; border-radius:50%;
+  background: radial-gradient(circle, rgba(0,255,167,.18) 0%, rgba(0,255,167,0) 65%); }
+.label { position:absolute; left:120px; top:300px; padding:10px 22px; border-radius:999px;
+  font-size:30px; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+  background:rgba(0,255,167,.14); color:#00ffa7; border:2px solid rgba(0,255,167,.5); }
+.label.warn { background:rgba(255,204,51,.14); color:#ffcc33; border-color:rgba(255,204,51,.55); }
+.num { position:absolute; left:120px; top:372px; font-weight:900; line-height:1; letter-spacing:-.04em;
+  color:#00ffa7; white-space:nowrap; transform-origin:0% 50%; }
+.num.warn { color:#ffcc33; }
+.num small { font-size:.38em; font-weight:700; letter-spacing:0; color:#f2fff8; margin-left:8px; }
+.title { position:absolute; left:120px; top:600px; width:660px; font-size:66px; font-weight:900;
+  line-height:1.05; letter-spacing:-.02em; }
+.proof { position:absolute; left:120px; top:790px; width:660px; height:380px; }
+.shot { width:660px; border-radius:22px; overflow:hidden; border:3px solid rgba(255,255,255,.85);
+  box-shadow:0 30px 80px rgba(0,0,0,.55); background:#fff; }
+.shot img { display:block; width:100%; height:auto; transform-origin:50% 30%; }
+.source { position:absolute; left:120px; top:1196px; font-size:28px; font-weight:400; opacity:.75; }
+.source b { font-weight:700; }
+.tag { position:absolute; right:-6px; top:-22px; padding:6px 14px; background:#ffcc33; color:#111;
+  font-size:28px; font-weight:900; letter-spacing:.06em; border-radius:8px; z-index:3; }
+.note { position:absolute; left:120px; top:1130px; font-size:34px; font-weight:700; color:#ffcc33; }
+.chips { display:flex; flex-wrap:wrap; gap:16px; }
+.chip { padding:14px 22px; border-radius:16px; font-size:34px; font-weight:700;
+  background:rgba(255,255,255,.08); border:2px solid rgba(255,255,255,.22); }
+.big { font-size:46px; font-weight:700; line-height:1.15; padding:28px 32px; border-radius:22px;
+  background:rgba(255,255,255,.07); border:2px solid rgba(255,255,255,.2); }
+
+#hook-num { font-size:170px; }
+</style>
+<div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+  <div class="glow" id="hook-glow"></div>
+  <div class="label" id="hook-label">Evolution API · WhatsApp</div>
+  <div class="num" id="hook-num"><span>10.400</span></div>
+  <svg id="hook-star" width="140" height="140" viewBox="0 0 24 24" style="position:absolute;left:800px;top:395px"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21.1 7 14.2 2 9.3l6.9-1z" fill="#00ffa7"/></svg>
+  <div class="title" id="hook-title">estrelas no GitHub</div>
+  <div class="big" id="hook-big" style="position:absolute;left:120px;top:800px;width:660px">API grátis para<br>automatizar o WhatsApp</div>
+  <div class="source" id="hook-source">Fonte: <b>GitHub · 20/12/2026</b></div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#hook-num", {scale:1.12}, {scale:1, duration:.5, ease:"power3.out"}, 0);
+tl.fromTo("#hook-star", {rotation:-25, scale:.8}, {rotation:0, scale:1, duration:.6, ease:"back.out(2)"}, 0);
+tl.fromTo("#hook-big", {y:0}, {y:-10, duration:2.5, ease:"sine.inOut"}, .3);
+tl.fromTo("#hook-glow", {x:0, y:0}, {x:160, y:220, duration:3.00, ease:"none"}, 0);
+window.__timelines["hook"] = tl;
+</script>
+</template>
