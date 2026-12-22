@@ -1,6 +1,6 @@
 # Vídeo 1 do PassaCV · Legenda e comentário fixado
 
-Status: para aprovação do Felipe. Nada foi postado.
+Status: aprovado pelo Felipe em 22/12/2026. Não postado.
 
 ## Legenda
 
