@@ -1,0 +1,109 @@
+{
+  "skills": {
+    "ad-library-teardown": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "11d4c77df86d5947d664551d5f84ad6fb8f8c474a24cabbecf067c18c6fcca57",
+      "installMode": "copy",
+      "skillPath": "skills/ad-library-teardown/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "audience-research": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "c528dbf8db3fde4adefb03b790f42d7409fe29caf47b924dd88c359334c07cc7",
+      "installMode": "copy",
+      "skillPath": "skills/audience-research/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "comment-mining": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "b04130f646589c2c0ab729fc11a5e22fbb22ff3e38dfbca938d81a3734e20101",
+      "installMode": "copy",
+      "skillPath": "skills/comment-mining/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "competitor-social-research": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "23bcf408b2e8aaf38f173da6bbb599cfcbbd0963814252bd3e4a9ca84bbc1008",
+      "installMode": "copy",
+      "skillPath": "skills/competitor-social-research/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "content-repurposing": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "047e1246c65bbdf72d786a82a478616f66b862c2dbe20562366a1c38cd9edb40",
+      "installMode": "copy",
+      "skillPath": "skills/content-repurposing/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "creator-profile-teardown": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "8008480d4fdf40be8c63792fae39955ba47a76f0a0ec5d32f2c4e2a310103b12",
+      "installMode": "copy",
+      "skillPath": "skills/creator-profile-teardown/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "influencer-prospecting": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "048d676462a1f2db62e36b80451a81097fa390358449781ade1bc60ecb1c6a23",
+      "installMode": "copy",
+      "skillPath": "skills/influencer-prospecting/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "outlier-post-finder": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "54e835e98db740c3ef6cda2c5f273b2b41bf82331168884bd44d03ead2d44457",
+      "installMode": "copy",
+      "skillPath": "skills/outlier-post-finder/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "product-demand-research": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "20c718d8328ce1241095675fdfff7ffddabc73a9f949d8c750761a5467b04610",
+      "installMode": "copy",
+      "skillPath": "skills/product-demand-research/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "scrapecreators-api": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "5bf942c823d97c3ac154d8c540378dd2a969259e7ae5991c3493489b1e188831",
+      "installMode": "copy",
+      "skillPath": "skills/scrapecreators-api/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "social-listening-brief": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "f4ea9be2e28247b7da86e9a164664e8bff923f126d148f7b419b2978ccbe87f7",
+      "installMode": "copy",
+      "skillPath": "skills/social-listening-brief/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "transcript-intelligence": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "20a2e054b02e149ba822740f094ca504b4327b98899134a3c53a55fa3abb9515",
+      "installMode": "copy",
+      "skillPath": "skills/transcript-intelligence/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    },
+    "trend-discovery": {
+      "commit": "20905eda7cf7f77c806479e74f0cc7f98be41258",
+      "computedHash": "9011bf7fbb1246fdebfc89499a8b0bab049589e34a7f94cb3dd204af152a5501",
+      "installMode": "copy",
+      "skillPath": "skills/trend-discovery/SKILL.md",
+      "source": "ScrapeCreators/social-media-research-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
