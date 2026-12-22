@@ -16,12 +16,12 @@ Status: roteiro para aprovação. Nenhum vídeo foi produzido.
 | 7 | 27–31,5 s | Zoom em "atendia os cliente e o caixa" | ERRO · Português · **3** | Erro três: português errado e texto sem organização. Olha aqui: "atendia os cliente". |
 | 8 | 31,5–35 s | A tela para e começa a virar para o "Depois" | VIRADA · Mesma pessoa · **1** currículo | Só que a experiência dela era boa. Faltava escrever direito. |
 | 9 | 35–40,5 s | Tela real do site: bloco "Depois" | EXEMPLO FICTÍCIO · Nota estimada · **41 → 88** | Mesma pessoa, com contato, datas e resultados: nota estimada oitenta e oito. É estimativa, não garante vaga. |
-| 10 | 40,5–45 s | Página de teste do PassaCV | GRÁTIS · Comenta **TESTE** | Comenta TESTE e testa a nota do seu currículo grátis. |
+| 10 | 40,5–45 s | Página de teste do PassaCV | GRÁTIS · Comenta **TESTE** | Comenta TESTE e vê a nota de um currículo de exemplo, grátis. |
 
-## CTA: qual usar
+## CTA (aprovado pelo Felipe em 22/12/2026)
+"Comenta TESTE e vê a nota de um currículo de exemplo, grátis."
 
-- **Hoje:** "Comenta TESTE e vê a nota de um currículo de exemplo, grátis." A demonstração só aceita os 4 currículos fictícios.
-- **Quando o PassaCV aceitar currículo real:** a frase da cena 10, como está.
+Não usar "testa a nota do seu currículo": a demonstração só aceita os 4 currículos fictícios.
 
 ## Capa
 "SEU CURRÍCULO MORRE ANTES DE SER LIDO", sobre a nota 41 da cena 4, com EXEMPLO FICTÍCIO.
@@ -30,6 +30,6 @@ Status: roteiro para aprovação. Nenhum vídeo foi produzido.
 Batida eletrônica discreta, tensa até a cena 7. Corta por meio segundo na cena 8 e volta mais aberta na 9. Bem abaixo da voz.
 
 ## Antes de produzir
-- Aprovar o roteiro e escolher o CTA.
+- Aprovar o roteiro.
 - Manter EXEMPLO FICTÍCIO nas cenas 4 a 9 e ILUSTRATIVO nas cenas 1 a 3.
 - Capturar as telas direto de https://passacv-demo.pages.dev.
