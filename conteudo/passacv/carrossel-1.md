@@ -1,6 +1,6 @@
 # Carrossel 1 do PassaCV · 5 coisas para conferir antes de enviar
 
-Status: textos para aprovação do Felipe. Nenhuma imagem foi montada.
+Status: textos aprovados pelo Felipe em 22/12/2026. Imagens montadas em `carrossel-1/`, aguardando revisão. Não postado.
 Formato previsto: 7 slides, 1080x1350, mesmo visual do vídeo 1.
 Exemplos: currículo fictício da Ana Clara, em https://passacv-demo.pages.dev
 

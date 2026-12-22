@@ -1,0 +1,3 @@
+// node render.js  -> gera slide-1.png a slide-7.png
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});await p.goto('file://'+__dirname+'/slides.html');await p.evaluate(()=>document.fonts.ready);
+const s=await p.$$('.s');for(let i=0;i<s.length;i++){console.log(i+1,await s[i].evaluate(e=>{const r=e.getBoundingClientRect(),k=[...e.children].map(c=>c.getBoundingClientRect());return `topo ${Math.round(k[0].top-r.top)} base ${Math.round(r.bottom-k.at(-1).bottom)} estouro ${e.scrollHeight>1350||e.scrollWidth>1080}`}));await s[i].screenshot({path:`${__dirname}/slide-${i+1}.png`})}await b.close()})()
