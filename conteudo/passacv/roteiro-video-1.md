@@ -1,6 +1,6 @@
 # Reel 1: Seu currículo morre antes de ser lido
 
-45 s · 9:16 · narração em off (voz usada: Kokoro pm_alex, porque a MAI_03 não estava disponível) · objetivo: comentário com a palavra TESTE
+45 s · 9:16 · narração em off (voz usada: Kokoro pf_dora, feminina, porque a MAI_03 não estava disponível) · objetivo: comentário com a palavra TESTE
 Status: roteiro aprovado pelo Felipe em 22/12/2026. Vídeo em revisão, não postado.
 
 ## Roteiro
@@ -11,9 +11,9 @@ Status: roteiro aprovado pelo Felipe em 22/12/2026. Vídeo em revisão, não pos
 | 2 | 3,5–8,5 s | Currículo entrando num filtro (ILUSTRATIVO) | TRIAGEM · ATS · **1º** filtro | Algumas empresas usam um sistema de triagem, o ATS, antes de alguém abrir o arquivo. |
 | 3 | 8,5–14 s | O currículo vai para o fim da pilha (ILUSTRATIVO) | RISCO · Ficar pra trás · **0** leituras | Se ele não acha o que procura, seu currículo pode ficar pra trás sem ninguém ler. |
 | 4 | 14–18 s | Tela real do site: bloco "Antes" | EXEMPLO FICTÍCIO · Nota estimada · **41** | Olha esse exemplo fictício. Nota estimada: quarenta e um, de cem. |
-| 5 | 18–22,5 s | Zoom em "sem e-mail nem telefone" | ERRO · Sem contato · **1** | Erro um: sem e-mail e sem telefone. Nem dá pra chamar a pessoa. |
+| 5 | 18–22,5 s | Zoom em "sem e-mail nem telefone" | ERRO · Sem contato · **1** | Erro um: sem contato. Nem dá pra chamar a pessoa. |
 | 6 | 22,5–27 s | Zoom em "mercado bom preço - vendedora" | ERRO · Sem datas · **2** | Erro dois: experiência sem data. Ninguém sabe se foi um mês ou quatro anos. |
-| 7 | 27–31,5 s | Zoom em "atendia os cliente e o caixa" | ERRO · Português · **3** | Erro três: português errado e texto sem organização. Olha aqui: "atendia os cliente". |
+| 7 | 27–31,5 s | Zoom em "atendia os cliente e o caixa" | ERRO · Português · **3** | Erro três: português errado e escrita sem organização. Olha aqui: "atendia os cliente". |
 | 8 | 31,5–35 s | A tela para e começa a virar para o "Depois" | VIRADA · Mesma pessoa · **1** currículo | Só que a experiência dela era boa. Faltava escrever direito. |
 | 9 | 35–40,5 s | Tela real do site: bloco "Depois" | EXEMPLO FICTÍCIO · Nota estimada · **41 → 88** | Mesma pessoa, com contato, datas e resultados: nota estimada oitenta e oito. É estimativa, não garante vaga. |
 | 10 | 40,5–45 s | Página de teste do PassaCV | GRÁTIS · Comenta **TESTE** | Comenta TESTE e vê a nota de um currículo de exemplo, grátis. |
@@ -35,5 +35,5 @@ Batida eletrônica discreta, tensa até a cena 7. Corta por meio segundo na cena
 - Capturar as telas direto de https://passacv-demo.pages.dev.
 
 ## Tempos do vídeo renderizado
-Os tempos da tabela mudaram um pouco para acompanhar a fala. Total: 45 s; o CTA entra aos 41,2 s (92%).
+Os tempos da tabela mudaram um pouco para acompanhar a fala. Total: 45 s; o CTA entra aos 39,7 s (88%), mais cedo para ser falado devagar.
 Arquivos para refazer o vídeo: pasta `video-1-fonte/`.
