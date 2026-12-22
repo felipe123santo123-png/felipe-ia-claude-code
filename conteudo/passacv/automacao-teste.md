@@ -1,31 +1,46 @@
 # PassaCV · Automação da palavra TESTE
 
-Nada foi conectado, ativado ou postado. Limites consultados em 22/12/2026 por busca; confirmar na tela antes de ativar.
+Nada foi conectado, ativado ou postado. Limites do ManyChat consultados em 22/12/2026 por busca; confirmar na tela antes de ativar.
+
+Status: versão nova, com o link de vendas, AGUARDANDO aprovação do Felipe (22/12/2026). A versão aprovada antes, com a demonstração, está na `main`.
 
 ## Resposta pública (3 versões, o ManyChat alterna)
 
 1. Te respondi no direct. Se não aparecer, olha em "Solicitações de mensagem".
-2. Olha o seu direct! O teste é grátis e usa currículos de exemplo.
-3. O link foi pro seu direct. Depois me conta qual nota te surpreendeu.
+2. Olha o seu direct! O teste é grátis e não pede cadastro.
+3. O link foi pro seu direct. Depois me conta qual erro te surpreendeu.
 
 ## DM automática
 
 Oi! Aqui está o teste do PassaCV:
-https://passacv-demo.pages.dev
+https://passacv.pages.dev
 
-Você escolhe 1 dos 4 currículos de exemplo, todos fictícios, e vê a nota estimada e os erros em menos de 1 minuto. É grátis e não pede cadastro.
+Você cola o seu currículo na página e vê a nota estimada e os erros em menos de 1 minuto. É grátis pra testar.
 
-Ainda não dá pra testar o seu próprio currículo. A nota é uma estimativa e não garante vaga.
+Não coloque CPF, RG nem endereço completo, e leia o aviso de privacidade antes de enviar. Só para maiores de 18.
+
+A nota é uma estimativa e não garante vaga nem entrevista.
 
 Em que área você procura vaga?
+
+### Trecho para incluir SÓ quando o Pix estiver funcionando
+(entra antes de "A nota é uma estimativa")
+
+Se quiser, a reescrita do currículo em PDF custa R$ 9,90, pagamento único via Pix.
 
 ## Respostas manuais
 
 **"Quero testar o meu currículo"**
-Ainda não dá: hoje o teste só funciona com os currículos de exemplo. Por segurança, não me manda o seu currículo por aqui.
+Dá sim! Cola o texto em https://passacv.pages.dev. Não me manda o currículo por aqui, e não coloque CPF, RG nem endereço completo.
 
-**"Quanto custa?"**
-O teste de exemplo é grátis. Nesta demonstração não existe nenhum pagamento.
+**"Quanto custa?"** (enquanto o Pix não funciona)
+O teste é grátis. A reescrita vai custar R$ 9,90, mas ainda não está à venda.
+
+**"Quanto custa?"** (quando o Pix funcionar)
+O teste é grátis. A reescrita em PDF custa R$ 9,90, pagamento único via Pix, só se você quiser.
+
+**"O que acontece com o meu currículo?"**
+Ele é analisado pelo Gemini, do Google, no plano gratuito. O Google pode usar o conteúdo para melhorar produtos, e pessoas podem ler. Está tudo explicado na página antes de você enviar.
 
 **Respondeu a área**
 Boa! Vou usar isso para escolher os próximos exemplos. Qual parte do currículo é mais difícil pra você?
