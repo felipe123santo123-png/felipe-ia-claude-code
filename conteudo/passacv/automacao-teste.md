@@ -2,7 +2,7 @@
 
 Nada foi conectado, ativado ou postado. Limites do ManyChat consultados em 22/12/2026 por busca; confirmar na tela antes de ativar.
 
-Status: versão nova, com o link de vendas, AGUARDANDO aprovação do Felipe (22/12/2026). A versão aprovada antes, com a demonstração, está na `main`.
+Status: aprovada pelo Felipe em 22/12/2026, com o link de vendas. Não conectada nem ativada.
 
 ## Resposta pública (3 versões, o ManyChat alterna)
 

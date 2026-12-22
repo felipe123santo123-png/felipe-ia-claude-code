@@ -15,7 +15,7 @@
 
 ## Próximos passos
 
-1. Felipe aprova a nova `automacao-teste.md` antes de trocar no ManyChat.
+1. Nova `automacao-teste.md` aprovada em 22/12/2026; o Felipe troca no ManyChat.
 2. Corrigir o site (fora deste repositório).
 3. Quando o Pix funcionar, incluir o trecho dos R$ 9,90 na DM.
 4. Felipe testa a análise com um currículo inventado; depois, liberar a legenda do Carrossel 1.
