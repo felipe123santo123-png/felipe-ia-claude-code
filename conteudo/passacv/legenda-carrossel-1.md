@@ -1,7 +1,7 @@
 # Carrossel 1 do PassaCV · Legenda
 
 Status: para aprovação do Felipe. Nada foi postado.
-Link da bio: https://passacv.pages.dev
+Link da bio: https://passacv.pages.dev (em 22/12/2026 dava erro 522, fora do ar; só postar depois de o link abrir e o teste grátis ser conferido)
 
 ## Legenda
 
