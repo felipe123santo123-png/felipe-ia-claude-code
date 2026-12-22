@@ -1,0 +1,75 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#0b2f2b;font-family:Inter,sans-serif;color:#fff}
+#bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 62%,#14695f 0,#0b2f2b 62%)}
+.sc{position:absolute;inset:0;display:none}
+.top{position:absolute;left:70px;right:70px;top:210px;text-align:center}
+.chip{display:inline-block;font-weight:800;font-size:32px;letter-spacing:3px;padding:12px 28px;border-radius:12px;background:#ffd23f;color:#1b1b1b}
+.lab{margin-top:26px;font-weight:700;font-size:42px;letter-spacing:6px;color:#8fe3d4}
+.lab.r{color:#ff9d8f}
+.head{font-family:"Inter Display",Inter;font-weight:800;font-size:92px;line-height:1.02;letter-spacing:-2px;margin-top:8px}
+.num{font-family:"Inter Display",Inter;font-weight:900;font-size:210px;line-height:1;letter-spacing:-6px;color:#ffd23f;margin-top:6px;white-space:nowrap}
+.num small{font-size:64px;letter-spacing:-1px;font-weight:800;color:#fff;margin-left:20px}
+.vis{position:absolute;left:0;right:0;top:760px;height:860px}
+.win{position:absolute;left:110px;top:770px;width:860px;height:830px;border-radius:36px;overflow:hidden;background:#fff;box-shadow:0 30px 80px #0008}
+.win .cam{position:absolute;left:0;top:0;transform-origin:0 0}
+.win img{display:block}
+.hl{position:absolute;border:3px solid #e5392b;border-radius:7px;background:#e5392b22}
+.hl.g{border-color:#0c9a6c;background:#0c9a6c22}
+.doc{position:absolute;width:300px;height:390px;background:#fff;border-radius:18px;box-shadow:0 18px 40px #0007;padding:34px 30px}
+.doc i{display:block;height:16px;border-radius:8px;background:#c9d6d3;margin-bottom:20px}
+.doc i:first-child{height:28px;width:70%;background:#0e5f56}
+.row{position:absolute;left:0;width:700px;height:124px;border-radius:26px;background:#e9f3f1;color:#17332f;font-weight:700;font-size:38px;padding:24px 34px}
+.row span{display:block;font-weight:500;font-size:28px;color:#5c7a75;margin-top:4px}
+</style><body><div id="bg"></div>
+<div class="sc"><div class="top"><div class="chip">ILUSTRATIVO</div><div class="lab r">SEM RESPOSTA</div><div class="head">Não é azar</div><div class="num">0<small>retornos</small></div></div>
+ <div class="win" id="ph" style="left:150px;width:780px;background:#f7fbfa"></div></div>
+<div class="sc"><div class="top"><div class="chip">ILUSTRATIVO</div><div class="lab">TRIAGEM</div><div class="head">ATS</div><div class="num">1º<small>filtro</small></div></div><div class="vis" id="v2"></div></div>
+<div class="sc"><div class="top"><div class="chip">ILUSTRATIVO</div><div class="lab r">RISCO</div><div class="head">Ficar pra trás</div><div class="num">0<small>leituras</small></div></div><div class="vis" id="v3"></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab">NOTA ESTIMADA</div><div class="head">Antes</div><div class="num"><b id="n4">41</b><small>de 100</small></div></div><div class="win"><div class="cam"></div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab r">ERRO</div><div class="head">Sem contato</div><div class="num">1</div></div><div class="win"><div class="cam"></div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab r">ERRO</div><div class="head">Sem datas</div><div class="num">2</div></div><div class="win"><div class="cam"></div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab r">ERRO</div><div class="head">Português</div><div class="num">3</div></div><div class="win"><div class="cam"></div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab">VIRADA</div><div class="head">Mesma pessoa</div><div class="num">1<small>currículo</small></div></div><div class="win" id="flip"><div class="cam"></div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab">NOTA ESTIMADA</div><div class="head">Depois</div><div class="num">41 → <b id="n9">88</b></div></div><div class="win"><div class="cam"></div></div></div>
+<div class="sc"><div class="top"><div class="lab" style="margin-top:0">GRÁTIS</div><div class="head">Comenta</div><div class="num" id="tst">TESTE</div><div class="lab" style="letter-spacing:1px;color:#fff;margin-top:14px">Currículo de exemplo</div></div><div class="win" id="w10"><div class="cam"></div></div>
+ <div id="bub" style="position:absolute;left:150px;top:1330px;width:780px;height:150px;border-radius:75px;background:#fff;color:#17332f;box-shadow:0 20px 60px #0009;font-size:60px;font-weight:800;padding:36px 56px"><span id="ty"></span></div></div>
+<div class="sc" id="capa"><div style="position:absolute;left:60px;right:60px;top:330px;text-align:center"><div class="chip">EXEMPLO FICTÍCIO</div><div class="head" style="font-size:124px;line-height:1.0;margin-top:34px">SEU CURRÍCULO<br><span style="color:#ffd23f">PODE MORRER</span><br>ANTES DE<br>SER LIDO</div></div><div class="win" style="top:1010px;height:560px"><div class="cam"></div></div></div>
+<script>
+const $=(s,e=document)=>e.querySelector(s),SC=[...document.querySelectorAll('.sc')];let TL,M;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},mix=(a,b,k)=>a+(b-a)*k;
+const back=x=>{x=cl(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const cam=(i,src)=>{const c=$('.cam',SC[i]);const m=M[src]||{w:390};c.innerHTML=`<img src="${src}.png" style="width:${m.w}px">`;return c};
+const hl=(c,src,txt,g)=>{const k=M[src].k.find(k=>k.t.startsWith(txt));const d=document.createElement('div');d.className='hl'+(g?' g':'');Object.assign(d.style,{left:k.x-6+'px',top:k.y-3+'px',width:k.w+12+'px',height:k.h+6+'px'});c.appendChild(d);return[d,k]};
+const view=(c,x,y,s)=>c.style.transform=`translate(${-x*s}px,${-y*s}px) scale(${s})`;
+const doc=(p,w=[90,75,95,60,85])=>{const d=document.createElement('div');d.className='doc';d.innerHTML='<i></i>'+w.map(a=>`<i style="width:${a}%"></i>`).join('');p.appendChild(d);return d};
+let R=[],H={},docs2,docs3,you3;
+async function init(tl,m){TL=tl;M=m;
+ for(let i=0;i<6;i++){const r=document.createElement('div');r.className='row';r.style.left='40px';r.innerHTML='Currículo enviado<span>sem resposta</span>';$('#ph').appendChild(r);R.push(r)}
+ docs2=[0,1,2].map(()=>doc($('#v2')));
+ const g=document.createElement('div');g.style.cssText='position:absolute;left:190px;top:400px;width:700px;height:150px;border-radius:30px;background:#ffd23f;color:#17332f;font-weight:900;font-size:84px;text-align:center;line-height:150px;box-shadow:0 20px 50px #0008;z-index:3';g.textContent='ATS';$('#v2').appendChild(g);
+ you3=doc($('#v3'));you3.style.outline='10px solid #ff9d8f';docs3=[0,1,2,3,4].map(()=>doc($('#v3')));
+ for(const i of[3,4,5,6,7])cam(i,'antes');cam(8,'depois');cam(9,'teste');cam(10,'antes');
+ H[4]=hl($('.cam',SC[4]),'antes','— sem e-mail');H[5]=hl($('.cam',SC[5]),'antes','mercado bom');H[6]=hl($('.cam',SC[6]),'antes','atendia os');
+ H.a=hl($('.cam',SC[8]),'depois','ana.clara',1);H.b=hl($('.cam',SC[8]),'depois','Mercado Bom',1);H.c=hl($('.cam',SC[8]),'depois','Loja Vende',1);
+ $('#w10 .cam').innerHTML='<img src="teste.png" style="width:390px">';
+ await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));}
+function seek(t){let i=TL.findIndex(([a,b])=>t>=a&&t<b);if(t<0)i=10;else if(i<0)i=9;SC.forEach((s,k)=>s.style.display=k==i?'block':'none');
+ const s=SC[i];if(i==10){view($('.cam',s),0,8,860/316);return}
+ const [a,b]=TL[i],u=t-a,d=b-a,p=u/d;
+ const first=i==0;[...s.querySelectorAll('.top>*')].forEach((e,k)=>{const q=first?1:eo((u-k*.06)/.3);e.style.opacity=q;e.style.transform=`translateY(${(1-q)*40}px)`});
+ const n=$('.num',s);if(n){const q=back((u-.12)/.4);n.style.transform=`scale(${first?1+.12*Math.max(0,1-u/.35):mix(.6,1,q)})`}
+ $('#bg').style.transform=`scale(${1.05+.05*Math.sin(t*.8)})`;
+ const w=$('.win',s);if(w&&i!=7&&!first){const q=(i>=4&&i<=6)?1:eo(u/.4);w.style.transform=`translateY(${(1-q)*160}px)`;w.style.opacity=q}
+ const c=$('.cam',s),F=860/316;
+ if(i==0){R.forEach((r,k)=>{const y=k*146+40-u*85;r.style.top=y+'px';r.style.opacity=1})}
+ if(i==1){docs2.forEach((e,k)=>{const q=((u*.55+k/3)%1);const y=mix(-60,760,q);e.style.left='390px';e.style.top=y-190+'px';e.style.transform=`scale(${.72})`;e.style.opacity=q<.1?q*10:q>.55?cl(1-(q-.55)*3,.0,1):1})}
+ if(i==2){const q=eio((u-.5)/1.6);you3.style.left=mix(390,650,q)+'px';you3.style.top=mix(120,60,q)+'px';you3.style.zIndex=q<.5?9:0;you3.style.transform=`rotate(${q*12}deg) scale(${mix(1.15,.85,q)})`;you3.style.opacity=mix(1,.55,q);
+  docs3.forEach((e,k)=>{const z=eo((u-.5-k*.28)/.5);e.style.zIndex=k+1;e.style.left=250+k*34+'px';e.style.top=mix(900,190+k*42,z)+'px';e.style.transform=`rotate(${-6+k*3+u*.6}deg)`;e.style.opacity=z})}
+ if(i==3){view(c,0,mix(0,38,eio(p)),F*(1+.03*p));$('#n4').textContent=Math.round(41*eo((u-.2)/1.1))}
+ if(i>=4&&i<=6){const [e,k]=H[i];const z=eio((u-.05)/.7);const Z=mix(F,3.08,z)*(1+.02*p);const vh=830/Z,vw=860/Z;const py=[76,102,168][i-4];const y0=i==4?38:py+k.h/2-vh/2-0,ty=k.y+k.h/2-vh/2;view(c,cl(mix(0,k.x+k.w/2-vw/2,z),0,316-vw),cl(mix(y0,ty,z),0,457-vh),Z);const q=back((u-.6)/.35);e.style.opacity=cl((u-.6)/.15);e.style.transform=`scale(${mix(1.25,1,q)})`}
+ if(i==7){const q=eio((u-(d-1.3))/1.3);const sh=q*180;w.style.transform=`perspective(2200px) rotateY(${sh>90?sh-180:sh}deg)`;const src=sh>90?'depois':'antes';const im=$('img',c);if(!im.src.endsWith(src+'.png'))im.src=src+'.png';view(c,0,sh>90?0:mix(60,20,p),F)}
+ if(i==8){const q=eio((u-1.1)/2.6);view(c,0,mix(0,178,q),F);$('#n9').textContent=Math.round(mix(41,88,eo((u-.25)/1.2)));[['a',.7],['b',1.9],['c',2.5]].forEach(([k,s0])=>{H[k][0].style.opacity=cl((u-s0)/.2)})}
+ if(i==9){view(c,0,40+p*70,860/390);const f='TESTE';$('#ty').textContent=f.slice(0,Math.floor(cl((u-.7)/.7)*5))+(Math.floor(u*2.5)%2?'':'|');const q=back((u-.35)/.4);$('#bub').style.opacity=cl((u-.35)/.15);$('#bub').style.transform=`scale(${mix(.7,1,q)})`;$('#tst').style.transform=`scale(${1+.03*Math.sin(u*6)})`}
+}
+</script></body></html>

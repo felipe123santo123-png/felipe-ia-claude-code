@@ -1,14 +1,14 @@
 # Reel 1: Seu currículo morre antes de ser lido
 
-45 s · 9:16 · narração em off (voz provisória MAI_03) · objetivo: comentário com a palavra TESTE
-Status: roteiro para aprovação. Nenhum vídeo foi produzido.
+45 s · 9:16 · narração em off (voz usada: Kokoro pm_alex, porque a MAI_03 não estava disponível) · objetivo: comentário com a palavra TESTE
+Status: roteiro aprovado pelo Felipe em 22/12/2026. Vídeo em revisão, não postado.
 
 ## Roteiro
 
 | # | Tempo | Imagem | Texto na tela | Fala |
 |---|---|---|---|---|
 | 1 | 0–3,5 s | Celular com vários envios sem resposta (ILUSTRATIVO) | SEM RESPOSTA · Não é azar · **0** retornos | Você manda currículo e ninguém responde. Não é azar. |
-| 2 | 3,5–8,5 s | Currículo entrando num filtro (ILUSTRATIVO) | TRIAGEM · ATS · **1º** filtro | Muita empresa usa um sistema de triagem, o ATS, antes de alguém abrir o arquivo. |
+| 2 | 3,5–8,5 s | Currículo entrando num filtro (ILUSTRATIVO) | TRIAGEM · ATS · **1º** filtro | Algumas empresas usam um sistema de triagem, o ATS, antes de alguém abrir o arquivo. |
 | 3 | 8,5–14 s | O currículo vai para o fim da pilha (ILUSTRATIVO) | RISCO · Ficar pra trás · **0** leituras | Se ele não acha o que procura, seu currículo pode ficar pra trás sem ninguém ler. |
 | 4 | 14–18 s | Tela real do site: bloco "Antes" | EXEMPLO FICTÍCIO · Nota estimada · **41** | Olha esse exemplo fictício. Nota estimada: quarenta e um, de cem. |
 | 5 | 18–22,5 s | Zoom em "sem e-mail nem telefone" | ERRO · Sem contato · **1** | Erro um: sem e-mail e sem telefone. Nem dá pra chamar a pessoa. |
@@ -24,12 +24,16 @@ Status: roteiro para aprovação. Nenhum vídeo foi produzido.
 Não usar "testa a nota do seu currículo": a demonstração só aceita os 4 currículos fictícios.
 
 ## Capa
-"SEU CURRÍCULO MORRE ANTES DE SER LIDO", sobre a nota 41 da cena 4, com EXEMPLO FICTÍCIO.
+"SEU CURRÍCULO PODE MORRER ANTES DE SER LIDO", sobre a nota 41 da cena 4, com EXEMPLO FICTÍCIO.
 
 ## Trilha
 Batida eletrônica discreta, tensa até a cena 7. Corta por meio segundo na cena 8 e volta mais aberta na 9. Bem abaixo da voz.
 
 ## Antes de produzir
-- Aprovar o roteiro.
+- Roteiro aprovado.
 - Manter EXEMPLO FICTÍCIO nas cenas 4 a 9 e ILUSTRATIVO nas cenas 1 a 3.
 - Capturar as telas direto de https://passacv-demo.pages.dev.
+
+## Tempos do vídeo renderizado
+Os tempos da tabela mudaram um pouco para acompanhar a fala. Total: 45 s; o CTA entra aos 41,2 s (92%).
+Arquivos para refazer o vídeo: pasta `video-1-fonte/`.
