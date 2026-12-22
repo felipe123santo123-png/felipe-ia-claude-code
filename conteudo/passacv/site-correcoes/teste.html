@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teste grátis — PassaCV</title>
+  <meta name="description" content="Cole seu currículo e receba grátis a análise com nota de compatibilidade com sistemas ATS, erros e melhorias.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e5f56'/%3E%3Cpath d='M9 16.5l5 5L23 11' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="teste">
+  <div class="container">
+    <header class="topo">
+      <a class="logo" href="index.html" aria-label="PassaCV — início">
+        <span class="logo-marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+        Passa<em>CV</em>
+      </a>
+      <nav>
+        <a href="index.html">Início</a>
+        <a href="privacidade.html">Privacidade</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="etapa-envio">
+        <ol class="fluxo-passos" aria-label="Etapas do teste">
+          <li class="ativo">1 · Enviar</li>
+          <li>2 · Resultado</li>
+          <li>3 · Correção</li>
+        </ol>
+
+        <h1>Teste grátis do seu currículo</h1>
+        <p class="secao-sub">Cole o texto do seu currículo abaixo. Em menos de 1 minuto você recebe a nota, os erros e o que melhorar — de graça, sem cadastro.</p>
+
+
+        <div class="card">
+          <label class="campo-rotulo" for="curriculo">Seu currículo</label>
+          <p class="campo-dica">Nome, contato, resumo, experiências, formação, habilidades e cursos. Não envie CPF, RG, endereço completo nem documentos.</p>
+          <textarea id="curriculo" placeholder="Cole aqui o texto completo do seu currículo..."></textarea>
+          <div class="contador"><span id="contador-caracteres">0 / 12.000 caracteres</span><span>Mínimo 50 caracteres</span></div>
+
+          <div class="upload-box">
+            <label for="arquivo" style="cursor:pointer; display:block;">
+              <span class="upload-icone" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 20h16"/></svg></span>
+              <strong>Ou envie um arquivo .txt</strong>
+              <span>Toque aqui para escolher o arquivo no seu celular ou computador</span>
+            </label>
+            <input type="file" id="arquivo" accept=".txt,text/plain">
+            <div class="upload-arquivo" id="nome-arquivo"></div>
+          </div>
+
+          <details class="aviso aviso-teste aviso-detalhe">
+            <summary><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/></svg>Antes de enviar, saiba o que acontece com o seu currículo</summary>
+            <div class="detalhe-corpo">
+              <ul class="lista">
+                <li>Ele é enviado ao <strong>Google (Gemini)</strong>, que faz a análise, e passa pela <strong>Cloudflare</strong>, que hospeda e processa o site. Se você comprar a reescrita, o pagamento é processado pela <strong>Cakto</strong> (Pix).</li>
+                <li><strong>Atenção — este site usa o plano GRATUITO do Google Gemini.</strong> Ao enviar seu currículo de verdade, você concorda que o Google pode usar o conteúdo enviado para melhorar seus produtos e que revisores humanos podem ler o que é enviado. Não envie informações sensíveis — CPF, RG, endereço completo, dados bancários, dados de saúde ou documentos. Você envia seu currículo por sua conta e risco. O nosso servidor não guarda o texto do seu currículo (ele é apagado logo após a entrega), mas não podemos apagar o que o Google retiver nos termos dele. Você pode pedir a exclusão dos seus registros aqui a qualquer momento no botão “Excluir meus dados” — veja a <a href="privacidade.html">Política de Privacidade</a>.</li>
+                <li>Ele é usado só para gerar a sua análise (e a reescrita, se você comprar) e é <strong>apagado logo após a entrega</strong>. Nada do seu currículo fica guardado no nosso servidor.</li>
+                <li>Não envie CPF, RG, endereço completo nem outros documentos — só o necessário para a análise (nome, contato, experiências, formação e habilidades).</li>
+                <li>Este teste é só para <strong>maiores de 18 anos</strong>.</li>
+              </ul>
+              <p style="margin:8px 0 0;">Detalhes na <a href="privacidade.html">Política de Privacidade</a>.</p>
+            </div>
+          </details>
+
+          <div id="erro-envio" class="aviso aviso-erro escondido"></div>
+
+          <label class="consentimento">
+            <input type="checkbox" id="consentimento">
+            <span>Li e concordo: meu currículo de verdade será enviado ao Google (Gemini, plano gratuito) — o Google pode usar o conteúdo para melhorar seus produtos e revisores humanos podem lê-lo — e será usado para gerar a análise e a reescrita, conforme a <a href="privacidade.html">Política de Privacidade</a>. Envio por minha conta e risco.</span>
+          </label>
+          <div class="aviso aviso-ok aviso-exclusao escondido"></div>
+          <button class="btn btn-grande" id="btn-analisar" type="button">Analisar meu currículo grátis
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="ajuda"><button type="button" class="link-excluir btn-excluir-dados">Excluir meus dados</button></p>
+        </div>
+      </section>
+
+      <section id="etapa-carregando" class="escondido">
+        <div class="card carregando">
+          <div class="spinner" aria-hidden="true"></div>
+          <p><strong>Analisando seu currículo...</strong></p>
+          <p>A inteligência artificial está lendo a estrutura, as palavras-chave e os pontos de atenção. Isso leva alguns segundos.</p>
+          <ul class="etapas-carga">
+            <li>Lendo a estrutura do documento</li>
+            <li>Comparando com palavras-chave da área</li>
+            <li>Calculando sua nota estimada</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="etapa-resultado" class="escondido">
+        <ol class="fluxo-passos" aria-label="Etapas do teste">
+          <li>1 · Enviar</li>
+          <li class="ativo">2 · Resultado</li>
+          <li>3 · Correção</li>
+        </ol>
+        <div class="resultado-cabecalho">
+          <h1>Resultado da análise</h1>
+        </div>
+
+        <div class="aviso aviso-teste escondido" id="aviso-mock"></div>
+
+        <div class="card nota-card">
+          <div class="nota-anel" id="nota-anel">
+            <div class="nota-numero" id="nota-numero">–</div>
+            <div class="nota-de">de 100</div>
+          </div>
+          <p class="nota-veredito" id="nota-veredito"></p>
+          <p class="nota-rotulo">nota estimada de compatibilidade com ATS</p>
+          <div class="nota-escala">
+            <div class="barra" id="nota-barra-wrap"><div id="nota-barra" style="width:0%"></div></div>
+            <div class="escala-rotulos"><span>0</span><span>50</span><span>75</span><span>100</span></div>
+          </div>
+          <p class="nota-aviso">A nota é uma estimativa baseada em critérios comuns de triagem. Não garante aprovação em processos seletivos nem em sistemas ATS.</p>
+          <p id="resumo"></p>
+        </div>
+
+        <div class="card">
+          <div class="bloco-titulo">
+            <span class="bloco-icone erro" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span>
+            <h2>Erros encontrados</h2>
+            <span class="bloco-contagem" id="contagem-erros"></span>
+          </div>
+          <ul class="lista lista-erros" id="lista-erros"></ul>
+        </div>
+
+        <div class="card">
+          <div class="bloco-titulo">
+            <span class="bloco-icone fraco" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v5M12 16.5h.01"/><circle cx="12" cy="12" r="9"/></svg></span>
+            <h2>Pontos fracos</h2>
+            <span class="bloco-contagem" id="contagem-fracos"></span>
+          </div>
+          <ul class="lista" id="lista-fracos"></ul>
+        </div>
+
+        <div class="card">
+          <div class="bloco-titulo">
+            <span class="bloco-icone forte" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <h2>Pontos fortes</h2>
+            <span class="bloco-contagem" id="contagem-fortes"></span>
+          </div>
+          <ul class="lista" id="lista-fortes"></ul>
+        </div>
+
+        <div class="card">
+          <div class="bloco-titulo">
+            <span class="bloco-icone chave" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+            <h2>Palavras-chave que estão faltando</h2>
+            <span class="bloco-contagem" id="contagem-chaves"></span>
+          </div>
+          <div id="tags-faltando"></div>
+        </div>
+
+        <div class="card">
+          <div class="bloco-titulo">
+            <span class="bloco-icone ideia" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.7 1 1.5 1 2.5h6c0-1 .2-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></span>
+            <h2>Recomendações</h2>
+            <span class="bloco-contagem" id="contagem-melhorias"></span>
+          </div>
+          <ul class="lista" id="lista-melhorias"></ul>
+        </div>
+
+        <div class="oferta">
+          <span class="selo-oferta">Em breve</span>
+          <h2>Seu currículo corrigido</h2>
+          <div class="preco-linha"><span class="preco">Em breve</span><span class="preco-detalhe">preço previsto: R$ 9,90</span></div>
+          <p>Receba seu currículo reescrito pela IA — mesma experiência, mesma formação, só melhor escrito e organizado para o robô de triagem — e baixe o PDF pronto para enviar.</p>
+          <ul class="check">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Currículo reescrito sem inventar nada</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>PDF pronto para baixar na hora</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Pagamento via Pix, sem assinatura</li>
+          </ul>
+          <button class="btn btn-grande" id="btn-comprar" type="button" disabled>Em breve</button>
+          <p class="ajuda">A nota acima é uma estimativa e não garante aprovação em processos seletivos nem em sistemas ATS.</p>
+          <div class="garantia">
+            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Pagamento seguro</span>
+            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Sem mensalidade</span>
+          </div>
+        </div>
+
+        <div class="aviso aviso-ok aviso-exclusao escondido"></div>
+        <div style="text-align:center;">
+          <button class="btn btn-secundario" id="btn-novo-teste" type="button">Analisar outro currículo</button>
+          <p class="ajuda" style="margin-top:12px;"><button type="button" class="link-excluir btn-excluir-dados">Excluir meus dados</button></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p><span class="selo-piloto">A nota é uma estimativa</span></p>
+      <p>PassaCV — Currículo que Passa.</p>
+      <p><a href="privacidade.html">Política de Privacidade</a> · A nota é uma estimativa e não garante aprovação em processos seletivos.</p>
+    </footer>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

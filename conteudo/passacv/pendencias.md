@@ -6,16 +6,14 @@
 - [x] Teste grátis, sem cadastro; pede o texto do currículo (ou .txt), consentimento e maior de 18
 - [x] A página não promete vaga, entrevista ou aprovação
 - [x] A privacidade explica o Gemini gratuito
-- [ ] **Pagamento não funciona:** a Cakto não está configurada, mas a home e o resultado oferecem a reescrita por R$ 9,90 via Pix
-- [ ] **Canal de contato da privacidade** está como "a definir pelo responsável"
-- [ ] Textos internos à vista: "decisão do Felipe", "LANÇAMENTO REAL — GEMINI GRATUITO", "itens do funil", "testar o fluxo completo do funil"
-- [ ] O aviso do Gemini aparece duas vezes seguidas no topo da página de teste
-- [ ] "A maioria das empresas usa um robô" sem fonte
-- Não testado: se a análise funciona com um currículo e se a nota sai certa
+- [ ] **A ANÁLISE NÃO FUNCIONA.** Testada em 22/12/2026 com currículo inventado: erro 405, a nota não sai. As funções do servidor não foram publicadas
+- [ ] Publicar as 4 páginas corrigidas (`site-correcoes/`): botões "em breve", contato, textos internos, aviso repetido, "Algumas empresas usam"
+- [ ] Pagamento: Cakto não configurada
 
 ## Próximos passos
 
-1. Nova `automacao-teste.md` aprovada em 22/12/2026; o Felipe troca no ManyChat.
-2. Corrigir o site (fora deste repositório).
-3. Quando o Pix funcionar, incluir o trecho dos R$ 9,90 na DM.
-4. Felipe testa a análise com um currículo inventado; depois, liberar a legenda do Carrossel 1.
+1. Publicar o servidor e as páginas corrigidas (ver `site-correcoes/LEIA-ME.md`).
+2. Repetir a análise com um currículo inventado.
+3. Só depois de a nota sair: ativar a nova DM no ManyChat e liberar a legenda do Carrossel 1.
+4. Quando o Pix funcionar, incluir o trecho dos R$ 9,90 na DM.
+5. Gemini: fica no plano gratuito por decisão do Felipe; pago só quando houver vendas.

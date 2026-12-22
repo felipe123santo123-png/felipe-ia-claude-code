@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kit Emprego Completo — PassaCV</title>
+  <meta name="description" content="Currículo corrigido + carta + LinkedIn otimizado + mensagem para recrutadores . Em breve.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e5f56'/%3E%3Cpath d='M9 16.5l5 5L23 11' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/vendor/jspdf.min.js"></script>
+</head>
+<body data-pagina="kit">
+  <div class="container">
+    <header class="topo">
+      <a class="logo" href="index.html" aria-label="PassaCV — início">
+        <span class="logo-marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+        Passa<em>CV</em>
+      </a>
+      <nav>
+        <a href="teste.html">Fazer o teste grátis</a>
+        <a href="privacidade.html">Privacidade</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="aviso aviso-teste">
+        <strong>Em breve.</strong><br>
+        O Kit Emprego Completo ainda não está à venda.
+      </div>
+
+      <!-- Etapa 1: oferta -->
+      <section id="etapa-oferta-kit">
+        <h1>Kit Emprego Completo — tudo para se candidatar</h1>
+        <div class="oferta">
+          <span class="selo-oferta">Em breve</span>
+          <p>Os 4 itens num só pacote (preços previstos):</p>
+          <ul class="check" style="text-align:left; max-width: 420px; margin: 0 auto 16px;">
+            <li>Currículo reescrito + PDF pronto — R$ 9,90</li>
+            <li>Carta de apresentação personalizada — R$ 9,90</li>
+            <li>Perfil do LinkedIn otimizado (completo) — R$ 19,90</li>
+            <li>Mensagem curta para recrutadores — R$ 9,90</li>
+          </ul>
+          <div class="preco">R$ 29,90</div>
+          <p>Os 4 itens somam R$ 49,60 avulsos — no kit você economiza R$ 19,70.</p>
+          <div id="erro-kit" class="aviso aviso-erro escondido"></div>
+          <div class="botoes-coluna">
+            <button class="btn btn-grande" id="btn-kit-sim" type="button" disabled>Em breve</button>
+            <a class="btn btn-secundario" href="teste.html">Fazer o teste grátis primeiro</a>
+          </div>
+          <p class="ajuda">Tudo é gerado com os dados do seu currículo. Nenhuma experiência, curso ou emprego é inventado. A nota é uma estimativa e não garante aprovação em processos seletivos.</p>
+        </div>
+      </section>
+
+      <!-- Etapa 2: gerando -->
+      <section id="etapa-gerando-kit" class="escondido">
+        <div class="card carregando">
+          <div class="spinner" aria-hidden="true"></div>
+          <p><strong>Pagamento confirmado. Gerando os 4 itens do kit...</strong></p>
+          <p>A inteligência artificial está preparando seu currículo, sua carta, seu LinkedIn e sua mensagem — sem inventar nenhuma informação.</p>
+        </div>
+      </section>
+
+      <!-- Etapa 3: entrega -->
+      <section id="etapa-entrega-kit" class="escondido">
+        <div class="aviso aviso-ok">Pagamento confirmado (teste). Seu kit está pronto.</div>
+        <h1>Seu Kit Emprego Completo</h1>
+        <div id="lista-kit"></div>
+        <div class="card">
+          <div class="botoes-coluna">
+            <a class="btn btn-grande" href="entrega.html">Ver todos os meus arquivos</a>
+            <a class="btn btn-secundario" href="teste.html">Analisar outro currículo</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p><span class="selo-piloto">A nota é uma estimativa</span></p>
+      <p>PassaCV — Currículo que Passa.</p>
+      <p><a href="privacidade.html">Política de Privacidade</a> · A nota é uma estimativa e não garante aprovação em processos seletivos.</p>
+    </footer>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

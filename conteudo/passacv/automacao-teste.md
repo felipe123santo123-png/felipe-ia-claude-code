@@ -2,7 +2,7 @@
 
 Nada foi conectado, ativado ou postado. Limites do ManyChat consultados em 22/12/2026 por busca; confirmar na tela antes de ativar.
 
-Status: aprovada pelo Felipe em 22/12/2026, com o link de vendas. Não conectada nem ativada.
+Status: aprovada pelo Felipe em 22/12/2026, com o link de vendas. Não conectada. NÃO ATIVAR enquanto a análise do site der erro (ver `pendencias.md`).
 
 ## Resposta pública (3 versões, o ManyChat alterna)
 
