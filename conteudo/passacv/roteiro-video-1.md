@@ -1,7 +1,7 @@
 # Reel 1: Seu currículo morre antes de ser lido
 
 45 s · 9:16 · narração em off (voz usada: Kokoro pf_dora, feminina, porque a MAI_03 não estava disponível) · objetivo: comentário com a palavra TESTE
-Status: roteiro aprovado pelo Felipe em 22/12/2026. Vídeo em revisão, não postado.
+Status: versão 2 do vídeo aprovada pelo Felipe em 22/12/2026 (voz feminina pf_dora). Não postado.
 
 ## Roteiro
 
