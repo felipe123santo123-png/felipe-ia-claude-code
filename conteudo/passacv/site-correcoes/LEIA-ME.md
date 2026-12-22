@@ -1,3 +1,5 @@
+> **NÃO USAR.** O código do site fica com o Muse, que fez as correções por lá (22/12/2026). Esta pasta é só referência.
+
 # Correções do site https://passacv.pages.dev
 
 As 4 páginas desta pasta (`index`, `teste`, `kit`, `privacidade`) foram feitas a partir das páginas públicas de 22/12/2026.
