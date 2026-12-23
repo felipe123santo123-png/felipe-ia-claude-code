@@ -1,7 +1,8 @@
 # Carrossel 1 do PassaCV · Legenda
 
 Status: aprovada pelo Felipe em 22/12/2026, para usar SÓ quando https://passacv.pages.dev estiver funcionando. Não usar versão com a demonstração. Não postado.
-Link da bio: https://passacv.pages.dev (em 22/12/2026 dava erro 522: site ainda não publicado, deploy em andamento). Conferir a página antes de postar.
+Link da bio: https://passacv.pages.dev
+Em 23/12/2026 o site abre e a nota sai. Postar só quando o Felipe confirmar que o Muse liberou.
 
 ## Legenda
 

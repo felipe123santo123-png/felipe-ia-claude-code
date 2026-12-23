@@ -1,19 +1,26 @@
-# PassaCV · Pendências
+# PassaCV · Pendências (23/12/2026)
 
-## Conferência de https://passacv.pages.dev (22/12/2026, sem enviar currículo e sem pagar)
+Nada vai ao ar até o Felipe confirmar que o Muse liberou o site.
 
-- [x] Início, teste e privacidade abrem no celular
-- [x] Teste grátis, sem cadastro; pede o texto do currículo (ou .txt), consentimento e maior de 18
-- [x] A página não promete vaga, entrevista ou aprovação
-- [x] A privacidade explica o Gemini gratuito
-- [ ] **A ANÁLISE NÃO FUNCIONA.** Testada em 22/12/2026 com currículo inventado: erro 405, a nota não sai. As funções do servidor não foram publicadas
-- [ ] Site: o Muse corrigiu e está republicando. Conferir quando entrar no ar, inclusive os botões de compra, que não estavam na lista dele. Este repositório cuida só do Instagram
-- [ ] Pagamento: Cakto não configurada
+## Conferência do site (só currículos inventados, nenhum pagamento)
+- [x] O servidor responde (`mock: false`)
+- [x] A nota sai em ~2 s, mas 2 de 7 tentativas deram erro 504 (limite de 20 s)
+- [x] Contato, "Algumas empresas usam", sem o texto da "decisão do Felipe", sem aviso repetido, sem o rodapé antigo
+- [x] Botão de compra leva ao checkout, que mostra "Pagar com Pix — R$ 9,90" com link da Cakto
 
-## Próximos passos
+## Para o Muse
+- [ ] O checkout mostra, junto do botão de pagar, o erro "O pagamento via Pix (Cakto) ainda não foi configurado"
+- [ ] A IA chama datas de 2025 de "futuras": informar a data atual no pedido ao Gemini
+- [ ] Erro 504 em 2 de 7 análises
+- [ ] Kit ainda diz que a Cakto não foi configurada e "itens do funil"; a home diz "oferta em teste futuro"
+- [ ] Privacidade ainda diz "decisão do responsável, 22/12/2026"
+- [ ] `/api/metricas` é público e mostra vendas e receita (hoje, a compra fantasma de R$ 90,00)
+- [ ] Publicar a correção do pagamento fantasma e testar uma compra real, até a entrega do PDF
 
-1. Muse: publicar o servidor (pasta `functions`) junto com as páginas. O Felipe avisa quando estiver no ar.
-2. Repetir a análise com um currículo inventado.
-3. Só depois de a nota sair: ativar a nova DM no ManyChat e liberar a legenda do Carrossel 1.
-4. Quando o Pix funcionar, incluir o trecho dos R$ 9,90 na DM.
-5. Gemini: fica no plano gratuito por decisão do Felipe; pago só quando houver vendas.
+## Para o Felipe
+- [ ] ManyChat e Zernio: login (ver `publicar/LEIA-ME.md`)
+- [ ] Aprovar `roteiro-reel-2.md`
+
+## Depois da compra real testada
+- [ ] Incluir o trecho dos R$ 9,90 na DM e trocar a resposta "Quanto custa?"
+- Gemini: fica no plano gratuito; pago só quando houver vendas.
