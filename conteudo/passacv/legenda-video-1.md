@@ -1,6 +1,6 @@
 # Vídeo 1 do PassaCV · Legenda e comentário fixado
 
-Status: versão 3, com o final novo, aprovada em 23/12/2026 com o ajuste da nota já feito; falta o Felipe decidir sobre o 41. Não postado.
+Status: versão 3, com o final novo, aprovada em 23/12/2026 com o ajuste da nota já feito; NÃO USAR até o 41 virar a nota real, depois do v8. Não postado.
 
 ## Legenda
 

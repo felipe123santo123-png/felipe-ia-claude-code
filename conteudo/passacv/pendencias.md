@@ -21,9 +21,13 @@ Recado de 23/12/2026: a correção do pagamento fantasma está sendo publicada. 
 
 ## Para o Felipe
 - [ ] ManyChat e Zernio: login (ver `publicar/LEIA-ME.md`)
-- [ ] Aprovar o vídeo 1 (versão 4) e decidir sobre a nota 41
-- [ ] Carrossel 1: slides 3, 4 e 6 têm datas, "4 anos" e "40 clientes por dia" inventados. NÃO POSTAR antes de corrigir
-- [ ] Aprovar a legenda do Reel 2
+
+## Quando o v8 entrar no ar (ordem)
+1. Conferir os itens do Muse, inclusive o cartão "Depois" da página inicial.
+2. Medir a Ana Clara 3 vezes na análise real e trocar o 41 no vídeo 1: capa, cena 4 (tela e fala), cartões das cenas 4 a 8 e legenda.
+3. Medir a Lívia 3 vezes e produzir o Reel 2.
+4. Conferir o Carrossel 1 (slides 3, 4 e 6 já corrigidos) e mandar tudo para o Felipe aprovar.
+5. Só então juntar a branch na main. Decisão de 23/12/2026: nada junta antes.
 
 ## Depois da compra real testada
 - [ ] Incluir o trecho dos R$ 9,90 na DM e trocar a resposta "Quanto custa?"

@@ -2,7 +2,7 @@
 
 **NÃO POSTAR e não marcar data até o Felipe confirmar que o Muse liberou o site.** Link sempre https://passacv.pages.dev, nunca o da demonstração.
 
-O `video-1.mp4` é a versão 4 (sem nota nem dado inventado no "depois"). Só usar depois que o Felipe aprovar.
+**BLOQUEADO até o v8:** o `video-1.mp4` (versão 4) e a capa ainda mostram a nota 41, que não foi calculada. Trocar pela nota real antes de usar.
 
 | Ordem | Peça | Arquivos | Legenda |
 |---|---|---|---|

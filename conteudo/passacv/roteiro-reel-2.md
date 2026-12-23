@@ -36,7 +36,7 @@ Batida leve, sobe na cena 7 e fica bem abaixo da voz.
 - As análises apontaram o objetivo genérico e pediram para listar os programas e descrever a ajuda na feira.
 - As tarefas da cena 7 são exemplos de como detalhar, não fatos da Lívia. O vídeo não mostra nota depois da correção.
 
-## Legenda (AGUARDANDO aprovação)
+## Legenda (aprovada pelo Felipe em 23/12/2026)
 
 Primeiro emprego: currículo sem experiência não precisa ser vazio.
 

@@ -1,7 +1,7 @@
 # Reel 1: Seu currículo morre antes de ser lido
 
 45 s · 9:16 · narração em off (voz usada: Kokoro pf_dora, feminina, porque a MAI_03 não estava disponível) · objetivo: comentário com a palavra TESTE
-Status: versão 4 AGUARDANDO aprovação do Felipe (23/12/2026). Mudou só a cena 9 (e a virada no fim da 8). Não postado.
+Status: versão 4 NÃO PODE SER USADA até a nota 41 virar a nota real, depois do v8. As correções do cartão "Depois" foram aceitas em 23/12/2026. Mudou só a cena 9 (e a virada no fim da 8). Não postado.
 
 ## Roteiro
 
@@ -38,5 +38,5 @@ Batida eletrônica discreta, tensa até a cena 7. Corta por meio segundo na cena
 Os tempos da tabela mudaram um pouco para acompanhar a fala. Total: 45 s; o CTA entra aos 39,7 s (88%), mais cedo para ser falado devagar.
 Arquivos para refazer o vídeo: pasta `video-1-fonte/`.
 
-## Nota 41: em aberto
+## Nota 41: trocar pela nota real depois do v8 (decidido em 23/12/2026)
 O 41 é do exemplo ilustrativo da página inicial. O mesmo texto na análise real deu 25, 25 e 20 em 23/12/2026 (`reel-2-fonte/ana*.json`). Aparece na capa, na cena 4 (tela e fala), nas cenas 4 a 8 (cartão) e na legenda.
