@@ -5,9 +5,9 @@ Nada foi agendado nem postado. Fonte de todos os números: https://passacv-demo.
 
 | Dia | Formato | Tema | Gancho | CTA |
 |---|---|---|---|---|
-| Seg 04, 19h30 | Reel 1 | Seu currículo morre antes de ser lido: o exemplo que vai de 41 para 88 | "Você manda currículo e ninguém responde. Não é azar." | "Comenta TESTE e vê a nota do seu currículo, grátis." |
+| Seg 04, 19h30 | Reel 1 | Seu currículo morre antes de ser lido: o exemplo fictício da Ana Clara | "Você manda currículo e ninguém responde. Não é azar." | "Comenta TESTE e vê a nota do seu currículo, grátis." |
 | Ter 05, 19h30 | Carrossel 1 | 5 coisas para conferir antes de enviar | "Antes de mandar mais um currículo, confere essas 5 coisas." | "Salva para conferir antes do próximo envio." |
-| Qui 07, 19h30 | Reel 2 | Primeiro emprego: o exemplo da Mariana, 19 anos, nota 52 | "Nunca trabalhou? O erro do seu currículo não é esse." | "Manda para quem está procurando o primeiro emprego." |
+| Qui 07, 19h30 | Reel 2 | Primeiro emprego: o exemplo da Lívia, 19 anos, nota 35 | "Nunca trabalhou? O erro do seu currículo não é esse." | "Manda para quem está procurando o primeiro emprego." |
 | Sex 08, 19h30 | Carrossel 2 | 4 currículos, 4 notas, um erro em comum | "4 currículos. 4 notas. O mesmo erro nos 4." | "Comenta TESTE e eu te mando o link para ver o teste com currículos de exemplo." |
 | Dom 10, 18h | Reel 3 | Habilidade solta não prova nada: o exemplo do Rafael, nota 72 | "Para de só escrever 'Excel avançado' no currículo." | "Comenta em que área você procura vaga." |
 
@@ -19,9 +19,9 @@ Quarta e sábado: sem post.
 
 **Carrossel 1 (7 slides).** Capa · 1 contato no topo · 2 datas de início e fim · 3 resumo profissional no começo · 4 palavras da vaga que você realmente tem · 5 um número real do seu trabalho · slide final com o CTA.
 
-**Reel 2.** A análise da Mariana aponta 3 erros: objetivo genérico, falta de resumo e voluntariado mal descrito. Mostrar como descrever voluntariado e curso sem inventar nada.
+**Reel 2.** Roteiro em `roteiro-reel-2.md`.
 
-**Carrossel 2 (7 slides).** Capa · Mariana 52 · Patrícia 62 · Carlos 68 · Rafael 72 · o erro em comum: nenhum tem resumo profissional no início · slide final com o CTA.
+**Carrossel 2 (7 slides).** ATENÇÃO: as notas abaixo são da demonstração; medir de novo no site real antes de usar. Capa · Mariana 52 · Patrícia 62 · Carlos 68 · Rafael 72 · o erro em comum: nenhum tem resumo profissional no início · slide final com o CTA.
 
 **Reel 3.** O Rafael tem curso de Excel avançado, mas as experiências não mostram onde ele usou. Trocar a palavra solta por uma tarefa real.
 

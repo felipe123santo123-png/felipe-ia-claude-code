@@ -31,7 +31,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0b2f2b;font-family:I
 <div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab r">ERRO</div><div class="head">Sem datas</div><div class="num">2</div></div><div class="win"><div class="cam"></div></div></div>
 <div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab r">ERRO</div><div class="head">Português</div><div class="num">3</div></div><div class="win"><div class="cam"></div></div></div>
 <div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab">VIRADA</div><div class="head">Mesma pessoa</div><div class="num">1<small>currículo</small></div></div><div class="win" id="flip"><div class="cam"></div></div></div>
-<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab">NOTA ESTIMADA</div><div class="head">Depois</div><div class="num">41 → <b id="n9">88</b></div></div><div class="win"><div class="cam"></div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO · ILUSTRATIVO</div><div class="lab">DEPOIS</div><div class="head">Corrigido</div><div class="num">0<small>dados inventados</small></div></div><div class="win"><div class="cam"></div></div></div>
 <div class="sc"><div class="top"><div class="lab" style="margin-top:0">GRÁTIS</div><div class="head">Comenta</div><div class="num" id="tst">TESTE</div><div class="lab" style="letter-spacing:1px;color:#fff;margin-top:14px">Nota estimada do seu currículo</div></div><div class="win" id="w10"><div class="cam"></div></div>
  <div id="bub" style="position:absolute;left:150px;top:1330px;width:780px;height:150px;border-radius:75px;background:#fff;color:#17332f;box-shadow:0 20px 60px #0009;font-size:60px;font-weight:800;padding:36px 56px"><span id="ty"></span></div></div>
 <div class="sc" id="capa"><div style="position:absolute;left:60px;right:60px;top:330px;text-align:center"><div class="chip">EXEMPLO FICTÍCIO</div><div class="head" style="font-size:124px;line-height:1.0;margin-top:34px">SEU CURRÍCULO<br><span style="color:#ffd23f">PODE MORRER</span><br>ANTES DE<br>SER LIDO</div></div><div class="win" style="top:1010px;height:560px"><div class="cam"></div></div></div>
@@ -51,7 +51,7 @@ async function init(tl,m){TL=tl;M=m;
  you3=doc($('#v3'));you3.style.outline='10px solid #ff9d8f';docs3=[0,1,2,3,4].map(()=>doc($('#v3')));
  for(const i of[3,4,5,6,7])cam(i,'antes');cam(8,'depois');cam(9,'teste');cam(10,'antes');
  H[4]=hl($('.cam',SC[4]),'antes','— sem e-mail');H[5]=hl($('.cam',SC[5]),'antes','mercado bom');H[6]=hl($('.cam',SC[6]),'antes','atendia os');
- H.a=hl($('.cam',SC[8]),'depois','ana.clara',1);H.b=hl($('.cam',SC[8]),'depois','Mercado Bom',1);H.c=hl($('.cam',SC[8]),'depois','Loja Vende',1);
+ H.a=hl($('.cam',SC[8]),'depois','f1',1);H.b=hl($('.cam',SC[8]),'depois','f2',1);H.c=hl($('.cam',SC[8]),'depois','f3',1);
  $('#w10 .cam').innerHTML='<img src="teste.png" style="width:390px">';
  await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));}
 function seek(t){let i=TL.findIndex(([a,b])=>t>=a&&t<b);if(t<0)i=10;else if(i<0)i=9;SC.forEach((s,k)=>s.style.display=k==i?'block':'none');
@@ -69,7 +69,7 @@ function seek(t){let i=TL.findIndex(([a,b])=>t>=a&&t<b);if(t<0)i=10;else if(i<0)
  if(i==3){view(c,0,mix(0,38,eio(p)),F*(1+.03*p));$('#n4').textContent=Math.round(41*eo((u-.2)/1.1))}
  if(i>=4&&i<=6){const [e,k]=H[i];const z=eio((u-.05)/.7);const Z=mix(F,3.08,z)*(1+.02*p);const vh=830/Z,vw=860/Z;const py=[76,102,168][i-4];const y0=i==4?38:py+k.h/2-vh/2-0,ty=k.y+k.h/2-vh/2;view(c,cl(mix(0,k.x+k.w/2-vw/2,z),0,316-vw),cl(mix(y0,ty,z),0,457-vh),Z);const q=back((u-.6)/.35);e.style.opacity=cl((u-.6)/.15);e.style.transform=`scale(${mix(1.25,1,q)})`}
  if(i==7){const q=eio((u-(d-1.3))/1.3);const sh=q*180;w.style.transform=`perspective(2200px) rotateY(${sh>90?sh-180:sh}deg)`;const src=sh>90?'depois':'antes';const im=$('img',c);if(!im.src.endsWith(src+'.png'))im.src=src+'.png';view(c,0,sh>90?0:mix(60,20,p),F)}
- if(i==8){const q=eio((u-1.1)/2.6);view(c,0,mix(0,178,q),F);$('#n9').textContent=Math.round(mix(41,88,eo((u-.25)/1.2)));[['a',.7],['b',1.9],['c',2.5]].forEach(([k,s0])=>{H[k][0].style.opacity=cl((u-s0)/.2)})}
+ if(i==8){const q=eio((u-1.1)/2.6);view(c,0,mix(0,M.depois.h-830/F,q),F);[['a',.7],['b',1.9],['c',2.5]].forEach(([k,s0])=>{H[k][0].style.opacity=cl((u-s0)/.2)})}
  if(i==9){view(c,0,100+p*40,860/390);const f='TESTE';$('#ty').textContent=f.slice(0,Math.floor(cl((u-.7)/.7)*5))+(Math.floor(u*2.5)%2?'':'|');const q=back((u-.35)/.4);$('#bub').style.opacity=cl((u-.35)/.15);$('#bub').style.transform=`scale(${mix(.7,1,q)})`;$('#tst').style.transform=`scale(${1+.03*Math.sin(u*6)})`}
 }
 </script></body></html>

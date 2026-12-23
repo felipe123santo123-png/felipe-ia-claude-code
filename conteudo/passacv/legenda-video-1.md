@@ -1,12 +1,12 @@
 # Vídeo 1 do PassaCV · Legenda e comentário fixado
 
-Status: versão 3, com o final novo, AGUARDANDO aprovação do Felipe (23/12/2026). Não postado.
+Status: versão 3, com o final novo, aprovada em 23/12/2026 com o ajuste da nota já feito; falta o Felipe decidir sobre o 41. Não postado.
 
 ## Legenda
 
 Você manda currículo e ninguém responde. Não é azar.
 
-No exemplo fictício do vídeo, a nota estimada foi de 41 para 88 depois da correção.
+No exemplo fictício do vídeo, a nota estimada foi 41, de 100.
 
 3 erros para conferir no seu:
 1. Falta de contato no topo

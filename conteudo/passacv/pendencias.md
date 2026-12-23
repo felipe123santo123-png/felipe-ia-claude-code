@@ -16,12 +16,14 @@ Recado de 23/12/2026: a correção do pagamento fantasma está sendo publicada. 
 - [ ] Kit ainda diz que a Cakto não foi configurada e "itens do funil"; a home diz "oferta em teste futuro"
 - [ ] Privacidade ainda diz "decisão do responsável, 22/12/2026"
 - [ ] `/api/metricas` é público e mostra vendas e receita (hoje, a compra fantasma de R$ 90,00)
+- [ ] A página inicial ainda mostra o "Depois" da Ana Clara com nota 88, e-mail, telefone, datas, "4 anos", Excel e "40 clientes por dia". O 41 também não bate com a análise real (25, 25, 20)
 - [ ] Publicar a correção do pagamento fantasma e testar uma compra real, até a entrega do PDF
 
 ## Para o Felipe
 - [ ] ManyChat e Zernio: login (ver `publicar/LEIA-ME.md`)
-- [ ] Aprovar o vídeo 1 (versão 3), a legenda e o comentário fixado
-- [ ] Aprovar `roteiro-reel-2.md`
+- [ ] Aprovar o vídeo 1 (versão 4) e decidir sobre a nota 41
+- [ ] Carrossel 1: slides 3, 4 e 6 têm datas, "4 anos" e "40 clientes por dia" inventados. NÃO POSTAR antes de corrigir
+- [ ] Aprovar a legenda do Reel 2
 
 ## Depois da compra real testada
 - [ ] Incluir o trecho dos R$ 9,90 na DM e trocar a resposta "Quanto custa?"
