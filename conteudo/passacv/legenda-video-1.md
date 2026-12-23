@@ -1,6 +1,6 @@
 # Vídeo 1 do PassaCV · Legenda e comentário fixado
 
-Status: aprovado pelo Felipe em 22/12/2026. Não postado.
+Status: versão 3, com o final novo, AGUARDANDO aprovação do Felipe (23/12/2026). Não postado.
 
 ## Legenda
 
@@ -13,7 +13,7 @@ No exemplo fictício do vídeo, a nota estimada foi de 41 para 88 depois da corr
 2. Experiência sem data
 3. Português errado e escrita sem organização
 
-Comenta TESTE e vê a nota de um currículo de exemplo, grátis.
+Comenta TESTE e vê a nota do seu currículo, grátis.
 
 A nota é uma estimativa e não garante vaga nem entrevista.
 
@@ -21,4 +21,4 @@ A nota é uma estimativa e não garante vaga nem entrevista.
 
 ## Comentário fixado
 
-Comenta TESTE e vê a nota de um currículo de exemplo, grátis. O link chega no seu direct.
+Comenta TESTE e vê a nota do seu currículo, grátis. O link chega no seu direct.

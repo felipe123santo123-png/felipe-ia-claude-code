@@ -9,6 +9,7 @@ Nada vai ao ar até o Felipe confirmar que o Muse liberou o site.
 - [x] Botão de compra leva ao checkout, que mostra "Pagar com Pix — R$ 9,90" com link da Cakto
 
 ## Para o Muse
+Recado de 23/12/2026: a correção do pagamento fantasma está sendo publicada. Os outros itens foram corrigidos ou encaminhados e vão no pacote v8, ainda sem autorização. Marcar só depois de conferir no ar.
 - [ ] O checkout mostra, junto do botão de pagar, o erro "O pagamento via Pix (Cakto) ainda não foi configurado"
 - [ ] A IA chama datas de 2025 de "futuras": informar a data atual no pedido ao Gemini
 - [ ] Erro 504 em 2 de 7 análises
@@ -19,6 +20,7 @@ Nada vai ao ar até o Felipe confirmar que o Muse liberou o site.
 
 ## Para o Felipe
 - [ ] ManyChat e Zernio: login (ver `publicar/LEIA-ME.md`)
+- [ ] Aprovar o vídeo 1 (versão 3), a legenda e o comentário fixado
 - [ ] Aprovar `roteiro-reel-2.md`
 
 ## Depois da compra real testada

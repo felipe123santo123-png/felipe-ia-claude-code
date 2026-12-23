@@ -5,7 +5,7 @@ Nada foi agendado nem postado. Fonte de todos os números: https://passacv-demo.
 
 | Dia | Formato | Tema | Gancho | CTA |
 |---|---|---|---|---|
-| Seg 04, 19h30 | Reel 1 | Seu currículo morre antes de ser lido: o exemplo que vai de 41 para 88 | "Você manda currículo e ninguém responde. Não é azar." | "Comenta TESTE e vê a nota de um currículo de exemplo, grátis." |
+| Seg 04, 19h30 | Reel 1 | Seu currículo morre antes de ser lido: o exemplo que vai de 41 para 88 | "Você manda currículo e ninguém responde. Não é azar." | "Comenta TESTE e vê a nota do seu currículo, grátis." |
 | Ter 05, 19h30 | Carrossel 1 | 5 coisas para conferir antes de enviar | "Antes de mandar mais um currículo, confere essas 5 coisas." | "Salva para conferir antes do próximo envio." |
 | Qui 07, 19h30 | Reel 2 | Primeiro emprego: o exemplo da Mariana, 19 anos, nota 52 | "Nunca trabalhou? O erro do seu currículo não é esse." | "Manda para quem está procurando o primeiro emprego." |
 | Sex 08, 19h30 | Carrossel 2 | 4 currículos, 4 notas, um erro em comum | "4 currículos. 4 notas. O mesmo erro nos 4." | "Comenta TESTE e eu te mando o link para ver o teste com currículos de exemplo." |
@@ -34,5 +34,5 @@ Quarta e sábado: sem post.
 
 ## CTA do Reel 1
 
-Aprovado: "Comenta TESTE e vê a nota de um currículo de exemplo, grátis."
-A demonstração não aceita currículo real, só os 4 exemplos. Não prometer teste do próprio currículo.
+Aprovado: "Comenta TESTE e vê a nota do seu currículo, grátis."
+Mudou em 23/12/2026: o site real aceita o próprio currículo. Link sempre https://passacv.pages.dev.

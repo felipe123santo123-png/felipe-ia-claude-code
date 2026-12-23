@@ -1,7 +1,7 @@
 # Reel 1: Seu currículo morre antes de ser lido
 
 45 s · 9:16 · narração em off (voz usada: Kokoro pf_dora, feminina, porque a MAI_03 não estava disponível) · objetivo: comentário com a palavra TESTE
-Status: versão 2 do vídeo aprovada pelo Felipe em 22/12/2026 (voz feminina pf_dora). Não postado.
+Status: versão 3 AGUARDANDO aprovação do Felipe (23/12/2026). Cenas 1 a 9 iguais à versão 2 aprovada; só a cena 10 mudou. Não postado.
 
 ## Roteiro
 
@@ -16,12 +16,12 @@ Status: versão 2 do vídeo aprovada pelo Felipe em 22/12/2026 (voz feminina pf_
 | 7 | 27–31,5 s | Zoom em "atendia os cliente e o caixa" | ERRO · Português · **3** | Erro três: português errado e escrita sem organização. Olha aqui: "atendia os cliente". |
 | 8 | 31,5–35 s | A tela para e começa a virar para o "Depois" | VIRADA · Mesma pessoa · **1** currículo | Só que a experiência dela era boa. Faltava escrever direito. |
 | 9 | 35–40,5 s | Tela real do site: bloco "Depois" | EXEMPLO FICTÍCIO · Nota estimada · **41 → 88** | Mesma pessoa, com contato, datas e resultados: nota estimada oitenta e oito. É estimativa, não garante vaga. |
-| 10 | 40,5–45 s | Página de teste do PassaCV | GRÁTIS · Comenta **TESTE** | Comenta TESTE e vê a nota de um currículo de exemplo, grátis. |
+| 10 | 40,5–45 s | Página de teste do PassaCV | GRÁTIS · Comenta **TESTE** | Comenta TESTE e vê a nota do seu currículo, grátis. |
 
-## CTA (aprovado pelo Felipe em 22/12/2026)
-"Comenta TESTE e vê a nota de um currículo de exemplo, grátis."
+## CTA (fala nova autorizada pelo Felipe em 23/12/2026)
+"Comenta TESTE e vê a nota do seu currículo, grátis."
 
-Não usar "testa a nota do seu currículo": a demonstração só aceita os 4 currículos fictícios.
+O site real aceita o próprio currículo. A tela da cena 10 vem de https://passacv.pages.dev.
 
 ## Capa
 "SEU CURRÍCULO PODE MORRER ANTES DE SER LIDO", sobre a nota 41 da cena 4, com EXEMPLO FICTÍCIO.

@@ -23,7 +23,7 @@ A nota é uma estimativa e não garante vaga nem entrevista.
 
 Em que área você procura vaga?
 
-### Trecho para incluir SÓ quando o Pix estiver funcionando
+### Trecho para incluir SÓ depois que o teste de compra real passar (decisão do Felipe, 23/12/2026)
 (entra antes de "A nota é uma estimativa")
 
 Se quiser, a reescrita do currículo em PDF custa R$ 9,90, pagamento único via Pix.

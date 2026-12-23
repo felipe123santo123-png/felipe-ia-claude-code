@@ -2,6 +2,8 @@
 
 **NÃO POSTAR e não marcar data até o Felipe confirmar que o Muse liberou o site.** Link sempre https://passacv.pages.dev, nunca o da demonstração.
 
+O `video-1.mp4` é a versão 3 (final novo). Só usar depois que o Felipe aprovar.
+
 | Ordem | Peça | Arquivos | Legenda |
 |---|---|---|---|
 | 1 | Vídeo 1 (Reel, 45 s) | `video-1.mp4`, `video-1-capa.jpg` | `../legenda-video-1.md` (mais o comentário fixado) |
