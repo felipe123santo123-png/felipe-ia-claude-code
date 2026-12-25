@@ -1,6 +1,6 @@
 # PassaCV · Automação da palavra TESTE
 
-Nada foi conectado, ativado ou postado. Limites do ManyChat consultados em 22/12/2026 por busca; confirmar na tela antes de ativar.
+Automação ativa no Zernio desde 25/12/2026, em todos os posts da @passacv.oficial.
 
 Status: DM aprovada, sem preço. Ferramenta: Zernio (decisão de 25/12/2026); ManyChat desligado. As notas sobre ManyChat abaixo são antigas.
 
@@ -47,7 +47,7 @@ Boa! Vou usar isso para escolher os próximos exemplos. Qual parte do currículo
 
 ## Configuração
 
-- Só UMA ferramenta responde à palavra TESTE: ManyChat. No Zernio, não criar automação de comentário.
+- Só UMA ferramenta responde à palavra TESTE: Zernio. O ManyChat nunca foi conectado.
 - Conta profissional no Instagram (comercial ou criador).
 - ManyChat Free: 25 contatos ativos por mês. Passou disso, considerar que ela para e responder manualmente.
 - Instagram: 1 mensagem automática por comentário, em até 7 dias. Só dá para continuar se a pessoa responder.
