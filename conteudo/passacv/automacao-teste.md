@@ -2,7 +2,7 @@
 
 Nada foi conectado, ativado ou postado. Limites do ManyChat consultados em 22/12/2026 por busca; confirmar na tela antes de ativar.
 
-Status: aprovada pelo Felipe em 22/12/2026, com o link de vendas. Não conectada. NÃO ATIVAR até o Felipe confirmar que o Muse liberou o site.
+Status: DM aprovada, sem preço. Ferramenta: Zernio (decisão de 25/12/2026); ManyChat desligado. As notas sobre ManyChat abaixo são antigas.
 
 ## Resposta pública (3 versões, o ManyChat alterna)
 

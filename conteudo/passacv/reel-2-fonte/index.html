@@ -1,0 +1,66 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#0b2f2b;font-family:Inter,sans-serif;color:#fff}
+#bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 62%,#14695f 0,#0b2f2b 62%)}
+.sc{position:absolute;inset:0;display:none}
+.top{position:absolute;left:70px;right:70px;top:210px;text-align:center}
+.chip{display:inline-block;font-weight:800;font-size:32px;letter-spacing:3px;padding:12px 28px;border-radius:12px;background:#ffd23f;color:#1b1b1b}
+.lab{margin-top:26px;font-weight:700;font-size:42px;letter-spacing:6px;color:#8fe3d4}
+.lab.r{color:#ff9d8f}
+.head{font-family:"Inter Display",Inter;font-weight:800;font-size:92px;line-height:1.02;letter-spacing:-2px;margin-top:8px}
+.num{font-family:"Inter Display",Inter;font-weight:900;font-size:210px;line-height:1;letter-spacing:-6px;color:#ffd23f;margin-top:6px;white-space:nowrap}
+.num small{font-size:64px;letter-spacing:-1px;font-weight:800;color:#fff;margin-left:20px}
+.vis{position:absolute;left:0;right:0;top:760px;height:860px}
+.win{position:absolute;left:110px;top:770px;width:860px;height:830px;border-radius:36px;overflow:hidden;background:#fff;box-shadow:0 30px 80px #0008}
+.win .cam{position:absolute;left:0;top:0;transform-origin:0 0}
+.win img{display:block}
+.hl{position:absolute;border:3px solid #e5392b;border-radius:7px;background:#e5392b22}
+.hl.g{border-color:#0c9a6c;background:#0c9a6c22}
+.doc{position:absolute;width:300px;height:390px;background:#fff;border-radius:18px;box-shadow:0 18px 40px #0007;padding:34px 30px}
+.doc i{display:block;height:16px;border-radius:8px;background:#c9d6d3;margin-bottom:20px}
+.doc i:first-child{height:28px;width:70%;background:#0e5f56}
+.row{position:absolute;left:0;width:700px;height:124px;border-radius:26px;background:#e9f3f1;color:#17332f;font-weight:700;font-size:38px;padding:24px 34px}
+.row span{display:block;font-weight:500;font-size:28px;color:#5c7a75;margin-top:4px}
+.cv{position:absolute;left:0;top:0;width:430px;padding:26px 28px;color:#17332f;font-size:15px;line-height:22px;transform-origin:0 0;background:#fff}
+.cv h4{font-size:12px;letter-spacing:1.5px;color:#0e5f56;margin:12px 0 2px;border-top:1px solid #dfe8e5;padding-top:9px}.cv b.nm{font-size:20px;line-height:28px}
+.cv span{position:relative}.st{position:absolute;left:-4px;top:50%;height:4px;background:#e5392b;border-radius:3px}
+.f{display:inline-block;border:5px dashed #c98a00;background:#fff6dc;color:#7a5400;border-radius:22px;padding:8px 30px}
+.p{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:56px 60px;color:#17332f;font-size:52px;font-weight:700;line-height:1.25}#o1,#c1{align-self:flex-start}.p small{display:block;font-size:34px;font-weight:600;color:#5c7a75;margin-bottom:14px}
+.it{display:flex;align-items:center;gap:32px;margin-top:44px;font-size:56px}.it i{width:70px;height:70px;border:7px solid #0e5f56;border-radius:18px;flex:none}
+.sw{border-radius:28px;background:#eef6f4;padding:24px 34px;margin-bottom:26px;font-size:44px}.sw s{color:#a2524a;font-weight:600;display:block;font-size:36px}
+</style><body><div id="bg"></div><div class="sc"><div class="top"><div class="chip">ILUSTRATIVO</div><div class="lab r">PRIMEIRO EMPREGO</div><div class="head">O erro é outro</div><div class="num">0<small>empregos</small></div></div><div class="win"><div class="cv"><b class="nm">LÍVIA EXEMPLO</b><br>19 anos<br>livia.exemplo@example.com<br>São Paulo - SP<h4>OBJETIVO</h4><span class="ob">busco uma oportunidade em uma empresa para crescer profissionalmente</span><h4>FORMAÇÃO</h4>Ensino médio completo, 2025<h4>CURSOS</h4><span class="inf">Informática</span><h4>OUTRAS ATIVIDADES</h4><span class="fe">Ajudei na feira da escola</span><br><span class="sx">Sem experiência</span><h4>HABILIDADES</h4>Organizada, comunicativa, aprende rápido</div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab ">O CURRÍCULO DE</div><div class="head">Lívia</div><div class="num">19<small>anos</small></div></div><div class="win"><div class="cv"><b class="nm">LÍVIA EXEMPLO</b><br>19 anos<br>livia.exemplo@example.com<br>São Paulo - SP<h4>OBJETIVO</h4><span class="ob">busco uma oportunidade em uma empresa para crescer profissionalmente</span><h4>FORMAÇÃO</h4>Ensino médio completo, 2025<h4>CURSOS</h4><span class="inf">Informática</span><h4>OUTRAS ATIVIDADES</h4><span class="fe">Ajudei na feira da escola</span><br><span class="sx">Sem experiência</span><h4>HABILIDADES</h4>Organizada, comunicativa, aprende rápido</div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab ">NOTA ESTIMADA</div><div class="head">Currículo dela</div><div class="num"><b id="n3">35</b><small>de 100</small></div></div><div class="win"><div class="cam"><img src="res.png" style="width:390px"></div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab r">ERRO</div><div class="head">Objetivo vago</div><div class="num">1<small></small></div></div><div class="win"><div class="cv"><b class="nm">LÍVIA EXEMPLO</b><br>19 anos<br>livia.exemplo@example.com<br>São Paulo - SP<h4>OBJETIVO</h4><span class="ob">busco uma oportunidade em uma empresa para crescer profissionalmente</span><h4>FORMAÇÃO</h4>Ensino médio completo, 2025<h4>CURSOS</h4><span class="inf">Informática</span><h4>OUTRAS ATIVIDADES</h4><span class="fe">Ajudei na feira da escola</span><br><span class="sx">Sem experiência</span><h4>HABILIDADES</h4>Organizada, comunicativa, aprende rápido</div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab ">TROCA</div><div class="head">Nome da vaga</div><div class="num">1<small>linha</small></div></div><div class="win"><div class="p"><small>OBJETIVO</small><span style="position:relative;color:#a2524a" id="o1">crescer profissionalmente</span><div style="margin-top:70px" id="o2"><small>TROCA POR</small><span class="f">nome da vaga</span><small style="margin-top:44px;font-size:42px">ex.: Auxiliar administrativo</small></div></div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab r">ERRO</div><div class="head">Sem detalhe</div><div class="num">2<small></small></div></div><div class="win"><div class="cv"><b class="nm">LÍVIA EXEMPLO</b><br>19 anos<br>livia.exemplo@example.com<br>São Paulo - SP<h4>OBJETIVO</h4><span class="ob">busco uma oportunidade em uma empresa para crescer profissionalmente</span><h4>FORMAÇÃO</h4>Ensino médio completo, 2025<h4>CURSOS</h4><span class="inf">Informática</span><h4>OUTRAS ATIVIDADES</h4><span class="fe">Ajudei na feira da escola</span><br><span class="sx">Sem experiência</span><h4>HABILIDADES</h4>Organizada, comunicativa, aprende rápido</div></div></div>
+<div class="sc"><div class="top"><div class="chip">ILUSTRATIVO</div><div class="lab ">COMO DETALHAR</div><div class="head">Se você fez, escreve</div><div class="num">3<small>exemplos</small></div></div><div class="win"><div class="p"><small>MARQUE SÓ O QUE VOCÊ FEZ</small><div class="it"><i></i>Anotei as vendas</div><div class="it"><i></i>Conferi o caixa</div><div class="it"><i></i>Atendi o público</div></div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab r">ERRO</div><div class="head">Curso solto</div><div class="num">3<small></small></div></div><div class="win"><div class="p"><small>CURSOS</small><span id="c1">Informática</span><div style="margin-top:70px" id="c2"><small>DIGA QUAIS</small><span class="f">quais programas?</span><small style="margin-top:44px;font-size:42px">ex.: Word · Excel</small></div></div></div></div>
+<div class="sc"><div class="top"><div class="chip">ILUSTRATIVO</div><div class="lab ">REGRA</div><div class="head">Só a verdade</div><div class="num">0<small>invenção</small></div></div><div class="win"><div class="p"><div class="sw"><s>crescer profissionalmente</s>nome da vaga</div><div class="sw"><s>ajudei na feira</s>o que você fez de verdade</div><div class="sw"><s>informática</s>programas que você usa</div></div></div></div>
+<div class="sc"><div class="top"><div class="chip">ILUSTRATIVO</div><div class="lab ">PRIMEIRO EMPREGO</div><div class="head">Manda pra</div><div class="num">1<small>amigo</small></div></div><div class="win"><div class="p" style="background:#e9f3f1"><div class="msg" style="margin-left:auto;width:640px;background:#cdeee0;border-radius:40px 40px 8px 40px;padding:34px 40px;font-size:46px">Lembrei de você!<div style="background:#fff;border-radius:24px;padding:26px 30px;margin-top:22px;font-size:40px">▶ Primeiro emprego: o erro é outro</div></div><div class="msg" style="margin-top:44px;width:470px;background:#fff;border-radius:40px 40px 40px 8px;padding:34px 40px;font-size:46px">Valeu, vou ver!</div></div></div></div>
+<div class="sc" id="capa"><div style="position:absolute;left:60px;right:60px;top:330px;text-align:center"><div class="chip">EXEMPLO FICTÍCIO</div><div class="head" style="font-size:132px;line-height:1.0;margin-top:34px">NUNCA<br>TRABALHOU?<br><span style="color:#ffd23f">O ERRO<br>É OUTRO</span></div></div><div class="win" style="top:1080px;height:440px"><div class="cv"><b class="nm">LÍVIA EXEMPLO</b><br>19 anos<br>livia.exemplo@example.com<br>São Paulo - SP<h4>OBJETIVO</h4><span class="ob">busco uma oportunidade em uma empresa para crescer profissionalmente</span><h4>FORMAÇÃO</h4>Ensino médio completo, 2025<h4>CURSOS</h4><span class="inf">Informática</span><h4>OUTRAS ATIVIDADES</h4><span class="fe">Ajudei na feira da escola</span><br><span class="sx">Sem experiência</span><h4>HABILIDADES</h4>Organizada, comunicativa, aprende rápido</div></div></div><script>const SC=[...document.querySelectorAll('.sc')],$=(s,e=document)=>e.querySelector(s);let TL,K;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},mix=(a,b,k)=>a+(b-a)*k,back=x=>{x=cl(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const W=860/430,view=(c,x,y,s)=>c.style.transform=`translate(${-x*s}px,${-y*s}px) scale(${s})`;
+async function init(tl){TL=tl;await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));
+ SC.forEach(s=>s.style.display='block');K={};const c=$('.cv',SC[1]),r=c.getBoundingClientRect();for(const n of['ob','fe','inf','sx']){const q=$('.'+n,c).getBoundingClientRect();K[n]={x:q.x-r.x,y:q.y-r.y,w:q.width,h:q.height}}K.H=r.height;
+ for(const [i,n] of[[3,'ob'],[5,'fe']]){const d=document.createElement('div');d.className='hl';Object.assign(d.style,{left:K[n].x-7+'px',top:K[n].y-4+'px',width:K[n].w+14+'px',height:K[n].h+8+'px'});$('.cv',SC[i]).appendChild(d)}
+ for(const e of[$('.sx',SC[0]),$('.sx',SC[10]),$('#o1')]){const d=document.createElement('i');d.className='st';if(e.id)d.style.height='8px';e.appendChild(d)}return K}
+function seek(t){let i=TL.findIndex(([a,b])=>t>=a&&t<b);if(t<0)i=10;else if(i<0)i=9;SC.forEach((s,k)=>s.style.display=k==i?'block':'none');const s=SC[i];
+ if(i==10){view($('.cv',s),0,K.sx.y+K.sx.h/2-440/2/2.4,2.4);$('.st',s).style.width='calc(100% + 8px)';return}
+ const [a,b]=TL[i],u=t-a,d=b-a,p=u/d,first=i==0;
+ [...s.querySelectorAll('.top>*')].forEach((e,k)=>{const q=first?1:eo((u-k*.06)/.3);e.style.opacity=q;e.style.transform=`translateY(${(1-q)*40}px)`});
+ const n=$('.num',s),q0=back((u-.12)/.4);n.style.transform=`scale(${first?1+.12*Math.max(0,1-u/.35):mix(.6,1,q0)})`;$('#bg').style.transform=`scale(${1.05+.05*Math.sin(t*.8)})`;
+ const w=$('.win',s);if(!first){const q=eo(u/.4);w.style.transform=`translateY(${(1-q)*160}px)`;w.style.opacity=q}
+ const c=$('.cv',s),H=K.H,vh=z=>830/z;
+ const to=(k,z,q)=>{const Z=mix(W,z,q)*(1+.02*p),ym=H-vh(Z);view(c,0,cl(mix(0,K[k].y+K[k].h/2-vh(Z)/2,q),0,Math.max(0,ym)),Z)};
+ if(i==0){const Z=2.3+.1*p;view(c,0,cl(K.sx.y+10-vh(Z)/2,0,H-vh(Z)),Z);$('.st',s).style.width=`calc(${100*eio((u-.25)/.7)}% + ${u>.25?8:0}px)`}
+ if(i==1)view(c,0,mix(0,H-vh(W),eio((u-1.2)/(d-1.8))),W);
+ if(i==2){const F=860/390;view($('.cam',s),0,mix(150,212,eio((u-.6)/2.5)),F);$('#n3').textContent=Math.round(35*eo((u-.3)/1.1))}
+ if(i==3||i==5){to(i==3?'ob':'fe',2.15,eio((u-.05)/.8));const h=$('.hl',s),q=back((u-.8)/.35);h.style.opacity=cl((u-.8)/.15);h.style.transform=`scale(${mix(1.2,1,q)})`}
+ const pop=(e,s0)=>{const q=back((u-s0)/.4);e.style.opacity=cl((u-s0)/.15);e.style.transform=`translateY(${(1-q)*50}px)`};
+ if(i==4){$('.st',s).style.width=`calc(${100*eio((u-.5)/.6)}% + 4px)`;pop($('#o2'),1.2)}
+ if(i==6)[...s.querySelectorAll('.it')].forEach((e,k)=>pop(e,2.3+k*1.15));
+ if(i==7)pop($('#c2'),1.7);
+ if(i==8)[...s.querySelectorAll('.sw')].forEach((e,k)=>pop(e,.25+k*.7));
+ if(i==9)[...s.querySelectorAll('.msg')].forEach((e,k)=>pop(e,.3+k*1.3));
+}</script></body></html>

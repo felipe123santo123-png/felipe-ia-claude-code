@@ -1,7 +1,7 @@
 # Reel 2: Primeiro emprego sem experiência
 
 ~46 s · 9:16 · narração em off (pf_dora, a mesma do vídeo 1) · objetivo: compartilhamento
-Status: aprovado pelo Felipe em 23/12/2026 com ajuste nas tarefas e no nome (feito). Vídeo não produzido: repetir a nota depois do v8 do site.
+Status: vídeo renderizado (52 s) e aprovado pelo Felipe em 25/12/2026.
 
 ## Gancho
 Fala: "Nunca trabalhou? O erro do seu currículo não é esse." Tela: PRIMEIRO EMPREGO · O erro é outro · **0** empregos

@@ -26,7 +26,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0b2f2b;font-family:I
  <div class="win" id="ph" style="left:150px;width:780px;background:#f7fbfa"></div></div>
 <div class="sc"><div class="top"><div class="chip">ILUSTRATIVO</div><div class="lab">TRIAGEM</div><div class="head">ATS</div><div class="num">1º<small>filtro</small></div></div><div class="vis" id="v2"></div></div>
 <div class="sc"><div class="top"><div class="chip">ILUSTRATIVO</div><div class="lab r">RISCO</div><div class="head">Ficar pra trás</div><div class="num">0<small>leituras</small></div></div><div class="vis" id="v3"></div></div>
-<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab">NOTA ESTIMADA</div><div class="head">Antes</div><div class="num"><b id="n4">41</b><small>de 100</small></div></div><div class="win"><div class="cam"></div></div></div>
+<div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab">NOTA ESTIMADA</div><div class="head">Antes</div><div class="num"><b id="n4">15</b><small>de 100</small></div></div><div class="win"><div class="cam"></div></div></div>
 <div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab r">ERRO</div><div class="head">Sem contato</div><div class="num">1</div></div><div class="win"><div class="cam"></div></div></div>
 <div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab r">ERRO</div><div class="head">Sem datas</div><div class="num">2</div></div><div class="win"><div class="cam"></div></div></div>
 <div class="sc"><div class="top"><div class="chip">EXEMPLO FICTÍCIO</div><div class="lab r">ERRO</div><div class="head">Português</div><div class="num">3</div></div><div class="win"><div class="cam"></div></div></div>
@@ -66,7 +66,7 @@ function seek(t){let i=TL.findIndex(([a,b])=>t>=a&&t<b);if(t<0)i=10;else if(i<0)
  if(i==1){docs2.forEach((e,k)=>{const q=((u*.55+k/3)%1);const y=mix(-60,760,q);e.style.left='390px';e.style.top=y-190+'px';e.style.transform=`scale(${.72})`;e.style.opacity=q<.1?q*10:q>.55?cl(1-(q-.55)*3,.0,1):1})}
  if(i==2){const q=eio((u-.5)/1.6);you3.style.left=mix(390,650,q)+'px';you3.style.top=mix(120,60,q)+'px';you3.style.zIndex=q<.5?9:0;you3.style.transform=`rotate(${q*12}deg) scale(${mix(1.15,.85,q)})`;you3.style.opacity=mix(1,.55,q);
   docs3.forEach((e,k)=>{const z=eo((u-.5-k*.28)/.5);e.style.zIndex=k+1;e.style.left=250+k*34+'px';e.style.top=mix(900,190+k*42,z)+'px';e.style.transform=`rotate(${-6+k*3+u*.6}deg)`;e.style.opacity=z})}
- if(i==3){view(c,0,mix(0,38,eio(p)),F*(1+.03*p));$('#n4').textContent=Math.round(41*eo((u-.2)/1.1))}
+ if(i==3){view(c,0,mix(0,38,eio(p)),F*(1+.03*p));$('#n4').textContent=Math.round(15*eo((u-.2)/1.1))}
  if(i>=4&&i<=6){const [e,k]=H[i];const z=eio((u-.05)/.7);const Z=mix(F,3.08,z)*(1+.02*p);const vh=830/Z,vw=860/Z;const py=[76,102,168][i-4];const y0=i==4?38:py+k.h/2-vh/2-0,ty=k.y+k.h/2-vh/2;view(c,cl(mix(0,k.x+k.w/2-vw/2,z),0,316-vw),cl(mix(y0,ty,z),0,457-vh),Z);const q=back((u-.6)/.35);e.style.opacity=cl((u-.6)/.15);e.style.transform=`scale(${mix(1.25,1,q)})`}
  if(i==7){const q=eio((u-(d-1.3))/1.3);const sh=q*180;w.style.transform=`perspective(2200px) rotateY(${sh>90?sh-180:sh}deg)`;const src=sh>90?'depois':'antes';const im=$('img',c);if(!im.src.endsWith(src+'.png'))im.src=src+'.png';view(c,0,sh>90?0:mix(60,20,p),F)}
  if(i==8){const q=eio((u-1.1)/2.6);view(c,0,mix(0,M.depois.h-830/F,q),F);[['a',.7],['b',1.9],['c',2.5]].forEach(([k,s0])=>{H[k][0].style.opacity=cl((u-s0)/.2)})}
