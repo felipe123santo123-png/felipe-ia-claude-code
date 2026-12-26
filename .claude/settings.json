@@ -30,5 +30,22 @@
         "repo": "Ootto-AI/claude-content-skills"
       }
     }
+  },
+  "permissions": {
+    "allow": [
+      "mcp__Zernio__get_account",
+      "mcp__Zernio__get_account_metrics",
+      "mcp__Zernio__get_metrics_catalog",
+      "mcp__Zernio__get_post",
+      "mcp__Zernio__get_post_metrics",
+      "mcp__Zernio__list_accounts",
+      "mcp__Zernio__list_commented_posts",
+      "mcp__Zernio__list_conversation_messages",
+      "mcp__Zernio__list_conversations",
+      "mcp__Zernio__list_post_comments",
+      "mcp__Zernio__list_posts",
+      "mcp__Zernio__search_operations",
+      "mcp__Zernio__docs_search"
+    ]
   }
 }
