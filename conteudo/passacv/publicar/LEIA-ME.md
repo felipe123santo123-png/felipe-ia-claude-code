@@ -15,3 +15,5 @@ Compra real NÃO confirmada até a entrega do PDF. Se alguém disser "paguei e n
 Não mexer em outras contas do Felipe.
 
 Tudo agendado no Zernio em 25/12/2026. Não apagar nem trocar as imagens do carrossel e as capas antes de 26/12 à noite: o Zernio busca esses arquivos desta branch.
+
+`reel-2-abertura-nova.mp4`: Reel 2 com outro texto nos 3 primeiros segundos ("Nunca trabalhou? · 3 erros no currículo"). Aguarda aprovação do Felipe; o agendado continua sendo `reel-2.mp4`.
