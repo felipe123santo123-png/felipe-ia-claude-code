@@ -4,14 +4,14 @@
 Status: vídeo renderizado (52 s) e aprovado pelo Felipe em 25/12/2026.
 
 ## Gancho
-Fala: "Nunca trabalhou? O erro do seu currículo não é esse." Tela: PRIMEIRO EMPREGO · O erro é outro · **0** empregos
+Fala: "Nunca trabalhou? O erro do seu currículo não é esse." Tela: PRIMEIRO EMPREGO · Nunca trabalhou? · **3** erros no currículo
 Alternativas: 1) "Para de escrever 'sem experiência' no currículo." 2) "Você já trabalhou e não percebeu."
 
 ## Roteiro
 
 | # | Tempo | Imagem | Texto na tela | Fala |
 |---|---|---|---|---|
-| 1 | 0–3 s | A linha "Sem experiência" sendo riscada (ILUSTRATIVO) | PRIMEIRO EMPREGO · O erro é outro · **0** empregos | Nunca trabalhou? O erro do seu currículo não é esse. |
+| 1 | 0–3 s | A linha "Sem experiência" sendo riscada (ILUSTRATIVO) | PRIMEIRO EMPREGO · Nunca trabalhou? · **3** erros no currículo | Nunca trabalhou? O erro do seu currículo não é esse. |
 | 2 | 3–8 s | Currículo da Lívia | EXEMPLO FICTÍCIO · Lívia · **19** anos | Olha a Lívia, um exemplo fictício. Dezenove anos, ensino médio completo e nenhum emprego até hoje. |
 | 3 | 8–12,5 s | Tela real do resultado no PassaCV | EXEMPLO FICTÍCIO · Nota estimada · **35** | A gente colocou o currículo dela no teste. Nota estimada: trinta e cinco, de cem. |
 | 4 | 12,5–17,5 s | Zoom em "crescer profissionalmente" | ERRO · Objetivo vago · **1** | Erro um: objetivo vago. "Crescer profissionalmente" todo mundo quer, e não diz qual vaga ela procura. |
