@@ -1,0 +1,145 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:L;src:url(lilita.woff2)}@font-face{font-family:N;src:url(nunito.woff2)}
+*{margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#20162B}svg{display:block}</style>
+<div id=r></div><span style="font-family:L">.</span><span style="font-family:N">.</span>
+<script>
+const K='#20162B',MU='#F6B93B',TE='#1FA39A',RE='#E8452C',CR='#FFF4DC',NI='#1B2A4B',LI='#C6E94B',SK='#C98A5E';
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),pr=(t,a,d)=>cl((t-a)/d),eo=x=>1-(1-x)**3,ei=x=>x**3,io=x=>x<.5?4*x**3:1-(-2*x+2)**3/2;
+const bk=x=>x<=0?0:x>=1?1:1+2.7*(x-1)**3+1.7*(x-1)**2,mix=(a,b,p)=>a+(b-a)*p,pop=(t,a,d=.32)=>bk(pr(t,a,d)),S=Math.sin;
+const g=(x,y,s,c,r=0,o=1)=>s<=0||o<=0?'':`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})" opacity="${o}">${c}</g>`;
+const T=(x,y,s,c,o={})=>`<text x="${x}" y="${y}" font-family="${o.n?'N':'L'}" font-size="${s}" fill="${o.f||'#fff'}" text-anchor="${o.a||'middle'}" ${o.k===0?'':`stroke="${o.kc||K}" stroke-width="${o.k||s*.2}" stroke-linejoin="round" paint-order="stroke"`}>${c}</text>`;
+const R=(x,y,w,h,r,f,k=8)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${k?`stroke="${K}" stroke-width="${k}"`:''}/>`;
+const P=(d,f='none',k=8,c=K)=>`<path d="${d}" fill="${f}" stroke="${c}" stroke-width="${k}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const C=(x,y,r,f,k=8)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${k?`stroke="${K}" stroke-width="${k}"`:''}/>`;
+const EL=(x,y,a,b,f,k=8)=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" ${k?`stroke="${K}" stroke-width="${k}"`:''}/>`;
+const bg=f=>`<rect width="1080" height="1920" fill="${f}"/>`;
+const rays=(t,c,x=540,y=860,n=14,o=.35)=>{let s='';for(let i=0;i<n;i++){const a=i/n*6.283+t*.25,b=a+3.1416/n;s+=`<path d="M${x} ${y}L${x+1900*Math.cos(a)} ${y+1900*S(a)}L${x+1900*Math.cos(b)} ${y+1900*S(b)}Z" fill="${c}"/>`}return `<g opacity="${o}">${s}</g>`};
+// ---------- personagens ----------
+function rosa(x,y,s,t,o={}){const m=o.m||'ok',b=S(t*2.6)*5,bl=(t%2.9)<.12?.1:1,ey=m=='choque'?1.35:1,tr=m=='choque'?S(t*60)*3:0;
+ const br={ok:[-4,4],choque:[-34,-34],triste:[-26,8],bravo:[14,-16],feliz:[-14,-14]}[m];
+ const mo={ok:P('M-42 78Q0 108 42 78','none',10),feliz:P('M-52 68Q0 138 52 68Z','#7A1F2B',9),choque:EL(0,98,28,38,'#7A1F2B',9),triste:P('M-40 106Q0 70 40 106','none',10),bravo:P('M-38 92L38 86','none',10)}[m];
+ const eye=q=>`<g transform="translate(${q*62} -6) scale(1 ${bl*ey})">${EL(0,0,27,30,'#fff',7)}${C((o.lx||0)*9,(o.ly||0)*9,12,K,0)}${C((o.lx||0)*9+4,(o.ly||0)*9-4,4,'#fff',0)}</g>`;
+ return g(x+tr,y,s,`
+ ${P('M-230 1300L-190 560Q-205 260 -90 218L90 218Q205 260 190 560L230 1300Z',RE,10)}${P('M-140 1300L-92 330Q0 380 92 330L140 1300Z',CR,9)}${P('M-92 330L-70 222M92 330L70 222','none',9)}
+ ${[[-60,430],[0,470],[56,424],[-30,520],[44,526],[-70,600],[10,620],[74,680],[-40,720],[30,780],[-84,820]].map(p=>C(p[0],p[1],11,TE,0)).join('')}
+ ${R(-38,150,76,86,20,SK,9)}
+ <g transform="translate(0 ${b}) rotate(${(o.tilt||0)+S(t*1.7)*1.6})">
+ ${C(0,-196,66,'#8D8796',9)}${P('M-168 10Q-186 -170 0 -178Q186 -170 168 10Q176 90 130 104L-130 104Q-176 90 -168 10Z','#8D8796',9)}
+ ${P('M-132 -10Q-140 -120 0 -122Q140 -120 132 -10Q132 150 0 172Q-132 150 -132 -10Z',SK,9)}${P('M-130 -34Q-60 -52 -20 -122Q50 -52 130 -40Q138 -150 0 -152Q-138 -150 -130 -34Z','#A7A1AF',9)}
+ ${C(-88,62,20,'#E8785C',0)}${C(88,62,20,'#E8785C',0)}${eye(-1)}${eye(1)}
+ <g fill="none" stroke="${TE}" stroke-width="10"><circle cx="-62" cy="-4" r="46"/><circle cx="62" cy="-4" r="46"/><path d="M-16 -6Q0 -18 16 -6"/></g>
+ ${P(`M-98 ${-64+br[0]}Q-62 ${-80+Math.min(...br)} -28 ${-64+br[1]}`,'none',12,'#6B6574')}${P(`M98 ${-64+br[0]}Q62 ${-80+Math.min(...br)} 28 ${-64+br[1]}`,'none',12,'#6B6574')}
+ ${P('M-6 26Q14 46 -8 52','none',8,'#9A5F3B')}${mo}${C(-140,60,13,MU,6)}${C(140,60,13,MU,6)}
+ ${m=='triste'?`<path d="M-86 ${40+(t*70%60)}q-13 24 0 30q13 -6 0 -30z" fill="#6EC6F1" stroke="${K}" stroke-width="5"/>`:''}</g>
+ ${o.arm||''}`)}
+function golp(x,y,s,t,o={}){const b=S(t*(o.ri?16:2.4))*(o.ri?9:5),lx=(o.lx||0)*10;
+ return g(x,y,s,`${P('M-270 1300L-230 600Q-250 250 -100 196L100 196Q250 250 230 600L270 1300Z','#3B4A6B',10)}${P('M-60 210L-50 340M60 210L50 340','none',9,LI)}
+ <g transform="translate(0 ${b}) rotate(${S(t*1.4)*2})">${P('M-190 60Q-210 -210 0 -226Q210 -210 190 60Q170 230 0 236Q-170 230 -190 60Z','#3B4A6B',10)}
+ ${P('M-134 20Q-140 -140 0 -146Q140 -140 134 20Q126 172 0 184Q-126 172 -134 20Z','#0F1730',9)}
+ ${P('M-116 34Q-100 164 0 170Q100 164 116 34Q0 -10 -116 34Z','#E2B48C',8)}
+ <path d="M-98 -36Q-62 -${(t%3.1)<.1?38:74} -24 -26Q-62 -14 -98 -36Z" fill="${LI}"/><path d="M98 -36Q62 -${(t%3.1)<.1?38:74} 24 -26Q62 -14 98 -36Z" fill="${LI}"/>
+ ${C(-60+lx,-36,9,'#0F1730',0)}${C(60+lx,-36,9,'#0F1730',0)}
+ ${P('M-10 40Q14 66 -10 72','none',8,'#A9754D')}${P(`M-78 84Q0 ${o.ri?116:104} 78 78Q${o.ri?56:60} ${o.ri?168:150} 0 ${o.ri?164:142}Q-56 ${o.ri?164:142} -78 84Z`,'#fff',8)}${P('M-40 98L-38 138M0 104L0 144M40 96L38 138','none',5)}${C(-38,120,0,MU,0)}</g>${o.arm||''}`)}
+const nota=(x,y,s,r=0,tx='R$ 800')=>g(x,y,s,R(-190,-95,380,190,18,'#7CC06A',10)+R(-164,-70,328,140,10,'#A9DB8C',5)+T(0,32,92,tx,{f:'#fff',k:16}),r);
+const phone=(x,y,s,c,r=0,f='#fff')=>g(x,y,s,R(-300,-560,600,1120,74,K,0)+R(-272,-532,544,1064,50,f,0)+`<svg x="-272" y="-532" width="544" height="1064" viewBox="-272 -532 544 1064" overflow="hidden">${c}</svg>`+R(-70,-512,140,30,15,K,0),r);
+const mao=(x,y,s,r=0)=>g(x,y,s,P('M-44 260L-54 80Q-96 40 -84 10Q-60 -4 -36 34L-34 -118Q-32 -156 -4 -156Q24 -156 24 -118L26 -14Q60 -32 74 0Q104 -12 112 24Q142 24 138 66Q136 180 96 260Z',SK,10),r);
+const banco=(x,y,s,t,sad)=>g(x,y,s,P('M-250 -120L0 -290L250 -120Z','#D9DEEA',10)+R(-230,-120,460,54,8,'#EEF1F8',10)+[-170,-60,60,170].map(q=>R(q-26,-66,52,250,6,'#fff',9)).join('')+R(-260,184,520,58,10,'#D9DEEA',10)+T(0,-148,62,'BANCO',{f:K,k:0})+C(-60,30,36,'#fff',8)+C(60,30,36,'#fff',8)+C(-70,34+S(t*3)*3,14,K,0)+C(50,34+S(t*3)*3,14,K,0)+P(sad?'M-36 110Q0 86 36 110':'M-30 104L30 104','none',9));
+const chave=(x,y,s,r=0,f=MU)=>g(x,y,s,P('M-40 -22L190 -22L190 60L150 60L150 24L116 24L116 60L78 60L78 24L-40 24Z',f,10)+C(-100,0,78,f,10)+C(-116,0,26,K,0),r);
+const carimbo=(x,y,s,tx,t,a,c=RE,r=-8,w)=>{const p=pr(t,a,.13);if(!p)return'';w=w||tx.length*62+70;return g(x,y,s*mix(2.6,1,ei(p)),R(-w/2,-86,w,172,22,c,12)+R(-w/2+16,-70,w-32,140,12,'none',0)+T(0,42,120,tx,{k:18}),r,p)};
+const bub=(x,y,w,h,tx,t,a,f='#fff',c=K,left=1)=>g(x,y,pop(t,a,.28),P(left?`M20 0H${w-20}Q${w} 0 ${w} 20V${h-20}Q${w} ${h} ${w-20} ${h}H20Q0 ${h} 0 ${h-20}V34L-26 0Z`:`M20 0H${w+26}L${w} 34V${h-20}Q${w} ${h} ${w-20} ${h}H20Q0 ${h} 0 ${h-20}V20Q0 0 20 0Z`,f,7)+tx.map((l,i)=>T(28,54+i*50,40,l,{n:1,a:'start',f:c,k:0})).join(''));
+const lupa=(x,y,s,r=0)=>g(x,y,s,P('M78 78L190 190','none',52)+P('M78 78L190 190','none',30,RE)+C(0,0,112,'rgba(180,230,255,.28)',20)+P('M-66 -30Q-44 -70 0 -76','none',12,'#fff'),r);
+const cozinha=t=>{let s=bg(MU);for(let i=0;i<9;i++)for(let j=0;j<5;j++)s+=R(i*132-54,900+j*132,124,124,12,(i+j)%2?'#FFD77A':'#F9C95C',0);
+ s+=R(90,330,330,420,18,CR,10)+R(116,356,278,368,8,'#8FD3EA',7)+P('M255 356V724M116 540H394','none',8)+C(330,430,38,'#FFE680',0)+P('M78 316Q250 470 432 316L432 300H78Z',RE,9);
+ s+=R(640,480,360,24,6,'#9A5F3B',8)+R(680,380,80,100,12,TE,8)+R(780,400,70,80,12,CR,8)+P('M900 480Q880 400 930 370Q980 400 950 480Z',RE,8);
+ return s+R(-20,1560,1120,400,0,'#C9762F',10)};
+const cidade=t=>{let s=bg(NI);s+=C(860,330,110,'#F4EFC4',0)+C(820,300,96,NI,0);for(let i=0;i<8;i++){const h=300+((i*97)%5)*90;s+=R(i*150-30,1700-h,136,h+260,0,'#142039',0);for(let k=0;k<6;k++)if((i*3+k*5)%4<2)s+=R(i*150+6+(k%2)*50,1740-h+(k>>1)*90,26,36,3,(i*7+k+Math.floor(t*1.3))%5?'#F6B93B':'#33456f',0)}return s};
+const titulo=(rot,man,t,a,y=300)=>g(540,y-28,1,T(0,0,50,rot,{f:MU,k:14,n:0}),0,pr(t,a,.15))+g(540,y+120,pop(t,a+.06),T(0,0,man.length>13?104:130,man));
+// ---------- cenas: (t local, d duracao, w tempos das falas) ----------
+const F={
+gancho(t,d,w){const sn=w[1]+.12,sh=t>sn&&t<sn+.45?S(t*110)*22*(1-pr(t,sn,.45)):0,q=ei(pr(t,sn-.1,.1)),v=Math.round(800*eo(pr(t,-.35,1.25)));
+ const fall=mix(-60,0,eo(pr(t,-.2,.5)));
+ let s=bg(t>sn?RE:TE)+rays(t*(t>sn?6:2),t>sn?'#FF7A4D':'#45C7B8',540,1050);
+ let trap=R(-430,60,860,130,26,'#B97A45',12)+P('M-390 100H390M-390 148H300','none',5,'#8a5529')+C(0,62,50,'#C9CFDA',10)+C(0,62,18,K,0);
+ trap+=nota(0,-70+fall+S(t*9)*6,1.25,S(t*7)*3);
+ const an=mix(-158,0,q);trap+=`<g transform="translate(0 74) rotate(${an} 0 0)">${P('M0 -46H380V46H0','none',34)}${P('M0 -46H380V46H0','none',18,'#E3E7EF')}</g>`;
+ for(let i=0;i<14&&t>sn;i++){const p=eo(pr(t,sn,.6)),a=i/14*6.28;trap+=g(Math.cos(a)*620*p,S(a)*420*p,1-p,P('M0 -40L12 -12L40 0L12 12L0 40L-12 12L-40 0L-12 -12Z',MU,7))}
+ s+=g(540+sh,1090+sh*.6,1.08,trap,-4);
+ const hy=t<sn?mix(1980,1560,eo(pr(t,.3,1.3))):mix(1560,2300,eo(pr(t,sn,.25)));s+=mao(690+S(t*13)*5,hy,1.5,-14);
+ s+=g(540+sh,470,1+.05*S(t*16)*(t<.9),T(0,0,96,'CAIU NA SUA CONTA',{k:22})+T(0,210,230,'R$ '+v,{f:MU,k:40}));
+ return s+carimbo(540,1110,.94,'NÃO DEVOLVE AINDA!',t,sn,K,-9,1010).replace('font-size="120"','font-size="108"')},
+neide(t,d,w){const bz=t>w[1]&&t<w[1]+.9?S(t*90)*10:0;let s=cozinha(t)+rosa(400,1010,1.22,t,{m:t>w[2]?'choque':'ok',lx:t>w[1]?1:0,ly:t>w[1]?.8:0});
+ s+=phone(830+bz,1210,.46,bg2('#24344f')+R(-235,-330,470,250,30,'#fff',6)+T(0,-250,56,'Pix recebido',{k:0,f:K})+T(0,-140,100,'+ R$ 800',{k:0,f:TE})+T(0,120,150,'14:02',{k:0}),8+bz*.4);
+ if(t>w[1]&&t<w[1]+1)for(let i=0;i<3;i++){const p=(t*2.2+i/3)%1;s+=`<circle cx="830" cy="1210" r="${170+p*240}" fill="none" stroke="#fff" stroke-width="12" opacity="${1-p}"/>`}
+ s+=titulo('DE: DESCONHECIDO','+ R$ 800',t,w[2]);return t<w[2]?s+g(540,360,pop(t,.1),R(-310,-85,620,160,30,CR,10)+T(0,28,96,'DONA ROSA',{f:RE,k:0})):s},
+msg(t,d,w){let s=cidade(t)+golp(mix(1400,820,eo(pr(t,w[1]-.1,.5))),1080,.95,t,{lx:-1});
+ const ty=t<w[1]?g(-230,-300,1,R(0,0,150,80,30,'#fff',6)+[0,1,2].map(i=>C(40+i*35,40+S(t*12-i)*8,9,'#8D8796',0)).join('')):'';
+ s+=phone(390,1000,1.05,bg2('#E9E0CF')+R(-272,-532,544,150,0,TE,0)+C(-200,-430,38,'#8D8796',5)+T(-140,-415,42,'Desconhecido',{k:0,a:'start',n:1})+ty+bub(-230,-320,470,84,['Moça, mandei errado!'],t,w[1])+bub(-230,-200,484,136,['É o dinheiro do remédio','da minha mãe'],t,w[2])+(t>w[2]+.7?bub(-230,-28,430,84,['Me ajuda, por favor'],t,w[2]+.8):''),-3+S(t*1.4));
+ return s+titulo('1 MINUTO DEPOIS','A HISTÓRIA TRISTE',t,w[1],275)},
+chave(t,d,w){const z=io(pr(t,w[1]-.1,.6));let s=bg('#E9E0CF')+rays(t,'#FFFFFF',540,960,14,.5);
+ s+=g(540,980,mix(1,1.22,z),R(-440,-190,880,400,50,'#fff',12)+T(-390,-105,58,'Devolve nessa chave:',{n:1,k:0,f:K,a:'start'})+chave(-270,50,.8,S(t*5)*4)+T(165,75,96,'***-8841',{k:0,f:RE}),-2+S(t*2));
+ s+=lupa(mix(1300,720,z)+S(t*2.2)*26,mix(1500,1010,z),1.7);
+ return s+titulo('PISTA','GUARDA ESSA CHAVE',t,w[1])},
+honesta(t,d,w){let s=cozinha(t);const hp=pop(t,w[0]+.2);s+=rosa(380,1010,1.22,t,{m:t>w[2]?'feliz':'ok',lx:t<w[2]?1:0,ly:t<w[2]?.8:0});
+ s+=g(380,690+S(t*3)*8,hp,`<ellipse rx="170" ry="38" fill="none" stroke="${K}" stroke-width="40"/><ellipse rx="170" ry="38" fill="none" stroke="#FFE680" stroke-width="22"/>`);
+ const n='8841'.slice(0,Math.floor(pr(t,w[1],.7)*4.99));s+=phone(820,1190,.5,bg2('#fff')+T(0,-280,64,'Novo Pix',{k:0,f:K})+R(-220,-210,440,120,24,'#EEF1F8',5)+T(0,-124,84,'***-'+n,{k:0,f:K})+T(0,70,130,'R$ 800',{k:0,f:RE})+R(-200,220,400,130,40,t>w[1]+1.5?TE:'#8D8796',6)+T(0,308,72,t>w[1]+1.5?'ENVIADO':'ENVIAR',{k:0}),6);
+ const f=pr(t,w[1]+1.4,.9);if(f>0&&f<1)s+=nota(mix(820,1400,ei(f)),mix(1100,500,eo(f)),.9,f*50);
+ return s+titulo('ELA MANDOU DE VOLTA','- R$ 800',t,w[1]+1.3)},
+golpe(t){const sh=S(t*80)*16*(1-pr(t,.35,.4));return cidade(t)+rays(t*4,LI,540,1000,12,.18)+golp(540+sh,mix(1500,1080,eo(pr(t,0,.25))),1.65,t,{ri:1})+carimbo(540,440,1.3,'ERA GOLPE',t,.38,RE,-6,680)},
+banco(t,d,w){let s=cidade(t)+golp(270,1120,1.05,t,{lx:1})+banco(790,1130,.95,t,t>w[1]);
+ s+=g(420,820,pop(t,w[1]),P('M-250 -120H330Q370 -120 370 -80V60Q370 100 330 100H-60L-130 180L-140 100H-250Q-290 100 -290 60V-80Q-290 -120 -250 -120Z','#fff',11)+T(20,22,86,'“FOI FRAUDE!”',{k:0,f:RE}));
+ return s+titulo('ENQUANTO ISSO','ELE CHAMA O BANCO',t,w[0])},
+med(t,d,w){const v=t>w[2],fl=io(pr(t,w[2]-.05,.45));let s=v?cidade(t):bg(TE)+rays(t,'#45C7B8');
+ s+=rosa(mix(540,270,fl),mix(1130,1160,fl),1.02,t,{m:v?'choque':'feliz',lx:v?1:0});if(v)s+=golp(mix(1500,850,fl),1110,1,t,{ri:1,lx:-1});
+ const sc=pop(t,w[0]+.9),x=mix(540,575,fl)+(v?S(t*30)*8:0);
+ s+=g(x,mix(1330,1060,fl),sc*mix(1,.85,fl),P('M0 -230Q110 -170 210 -170Q220 100 0 240Q-220 100 -210 -170Q-110 -170 0 -230Z',v?RE:'#fff',14)+T(0,30,140,'MED',{f:v?'#fff':TE,k:v?20:0}),mix(0,-24,fl));
+ return s+(v?titulo('USADO CONTRA ELA','VIROU ARMA',t,w[2]):titulo('MECANISMO ESPECIAL DE DEVOLUÇÃO','PROTEGE A VÍTIMA',t,w[1]-.6))},
+dobro(t,d,w){let s=bg('#4A1E2E')+rays(t,'#6B2A3C');const ln=(y,a,l,v,c)=>g(540,y,pop(t,a),R(-430,-62,860,124,24,CR,9)+T(-395,20,54,l,{k:0,f:K,a:'start'})+T(395,26,76,v,{k:0,f:c,a:'end'}));
+ s+=ln(620,.05,'Recebeu','+ R$ 800',TE)+ln(770,.35,'Devolveu','- R$ 800',RE)+ln(920,w[0]+1.1,'Banco tirou','- R$ 800',RE);
+ s+=rosa(540,1370,.86,t,{m:'triste',ly:-.6});s+=T(540,300,50,'EXTRATO DA ROSA',{f:MU,k:14});
+ s+=g(540,450,pop(t,w[0]+1.7),T(0,0,120,'SALDO: - R$ 800',{f:'#fff'}));return s+carimbo(540,1090,1.05,'PAGOU 2 VEZES',t,w[1]+.35,RE,-7,840)},
+porque(t,d,w){let s=bg(NI)+rays(t,'#24385f');const cx=(x,y,l,c,f)=>g(x,y,1,R(-170,-90,340,180,30,c,11)+T(0,-8,60,'CONTA',{k:0,f})+T(0,60,76,l,{k:0,f}));
+ s+=P('M250 640L250 980','none',26,'#fff')+P(`M250 980L250 ${mix(640,980,(t*1.5)%1)}`,'none',12,TE)+P('M200 920L250 985L300 920','none',26,'#fff');
+ const p=eo(pr(t,.1,.6));s+=P(`M440 1090L${mix(440,830,p)} ${mix(1090,760,p)}`,'none',26,RE);
+ s+=cx(250,570,'1',TE,'#fff')+cx(830,640,'2',RE,'#fff')+rosa(300,1130,.7,t,{m:t>w[1]?'choque':'ok',lx:1,ly:-1});
+ s+=chave(690+S(t*3)*8,950,.62,-38);
+ s+=T(250,440,52,'DE ONDE VEIO',{k:14})+T(830,510,52,'PRA ONDE FOI',{k:14});
+ s+=g(790,1190,pop(t,w[1]),R(-240,-110,480,220,30,CR,10)+T(0,-30,56,'DEVOLUÇÕES',{k:0,f:K})+T(0,80,120,'0',{k:0,f:RE}));
+ return s+T(540,290,104,t>w[2]?'FOI UM PIX NOVO':'CONTAS DIFERENTES',{f:t>w[2]?MU:'#fff'})},
+virada(t){const p=eo(pr(t,0,.35));return bg(NI)+`<circle cx="540" cy="1000" r="${p*1500}" fill="${TE}"/>`+(p>.5?rays(t*2,'#45C7B8',540,1000):'')+rosa(540,1080,1.4,t,{m:'bravo'})+g(540,470,pop(t,.12),T(0,0,170,'FAZ ASSIM',{f:MU}))},
+passo(n,t,f){return bg(f)+rays(t,'#fff',540,1000,14,.14)+g(170,360,pop(t,-.05,.3),C(0,0,120,RE,12)+T(0,62,180,n,{k:20}),S(t*3)*4)},
+p1(t,d,w){let s=F.passo('1',t,TE)+T(620,312,60,'ABRE O',{f:MU,k:16})+g(620,460,pop(t,.1),T(0,0,150,'EXTRATO'));
+ s+=phone(540,1010,.92,bg2('#fff')+T(0,-400,64,'Extrato',{k:0,f:K})+['Mercado|- R$ 54','Ônibus|- R$ 9','Pix recebido|+ R$ 800','Farmácia|- R$ 32'].map((l,i)=>{const[a,b]=l.split('|'),h=i==2&&t>1.1;return R(-240,-340+i*150,480,126,20,h?'#CFF3D8':'#EEF1F8',h?7:0)+T(-215,-262+i*150,40,a,{n:1,k:0,f:K,a:'start'})+T(215,-260+i*150,48,b,{k:0,f:i==2?TE:K,a:'end'})}).join(''));
+ return s+lupa(mix(900,690,io(pr(t,.2,.9)))+S(t*4)*10,mix(700,1030,io(pr(t,.2,.9))),1.15)},
+p2(t,d,w){const tp=1.75,k=t>tp&&t<tp+.18?.9:1;let s=F.passo('2',t,'#2D6CB5')+T(620,312,60,'TOCA EM',{f:MU,k:16})+g(650,460,pop(t,.9),T(0,0,124,'DEVOLVER'));
+ s+=phone(540,1010,.92,bg2('#fff')+T(0,-390,60,'Pix recebido',{k:0,f:K})+T(0,-250,130,'R$ 800',{k:0,f:TE})+T(0,-170,40,'de: Desconhecido',{n:1,k:0,f:'#6B6574'})+g(0,40,k*(1+.03*S(t*8)),R(-220,-80,440,160,44,t>tp?TE:RE,8)+T(0,28,84,t>tp?'FEITO':'DEVOLVER',{k:0})));
+ if(t<w[1])s+=mao(mix(960,640,eo(pr(t,.6,.8))),mix(1800,1230,eo(pr(t,.6,.8)))+(k<1?-14:0),1.05,-14);
+ else{const p=(t-w[1])/1.5;s+=nota(540,mix(1200,560,io(cl(p))),.95,S(t*6)*4,'R$ 800')+g(540,1330,pop(t,w[1]),R(-400,-70,800,130,30,CR,10)+T(0,20,66,'VOLTA PRA CONTA CERTA',{k:0,f:K}))}
+ return s},
+p3(t,d,w){let s=F.passo('3',t,'#4A1E2E')+T(640,312,60,'PIX NOVO?',{f:MU,k:16})+g(640,470,pop(t,.35),T(0,0,170,'NUNCA',{f:'#fff'}));
+ s+=golp(540,980,1.2,t,{ri:t<1.2})+chave(560,1290,1.35,-10+S(t*6)*6);const q=pr(t,1.15,.12),r=pr(t,1.27,.12);
+ return s+P(`M270 830L${mix(270,810,q)} ${mix(830,1410,q)}`,'none',q?96:0)+P(`M810 830L${mix(810,270,r)} ${mix(830,1410,r)}`,'none',r?96:0)+P(`M270 830L${mix(270,810,q)} ${mix(830,1410,q)}`,'none',q?66:0,RE)+P(`M810 830L${mix(810,270,r)} ${mix(830,1410,r)}`,'none',r?66:0,RE)},
+caiu(t,d,w){let s=bg(MU)+rays(t,'#FFD77A',540,960,14,.7);if(t<w[1])return s+rosa(280,1090,1.05,t,{m:'bravo',lx:1})+banco(780,1130,.85,t)+g(560,860,pop(t,w[0]+1.2),R(-280,-90,560,170,34,'#fff',11)+T(0,28,78,'QUERO O MED',{k:0,f:RE}))+titulo('JÁ CAIU?','CHAMA O BANCO',t,.05);
+ const v=Math.round(80*eo(pr(t,w[1],1.1)));return s+g(540,960,pop(t,w[1]-.05,.25),R(-350,-330,700,700,50,'#fff',14)+R(-350,-330,700,170,50,RE,14)+T(0,-208,96,'PRAZO',{k:0})+C(-200,-340,26,K,0)+C(200,-340,26,K,0)+T(0,190,380,v,{k:0,f:K})+T(0,310,96,'DIAS',{k:0,f:RE}),S(t*3)*2)+T(540,380,104,'PRA PEDIR O MED')},
+dado(t,d,w){const p=eo(pr(t,.2,2.2)),v=Math.round(26*p);let s=bg('#4A1E2E');for(let j=0;j<8;j++)for(let i=0;i<10;i++){const k=j*10+i,on=p*80>k,y=S(t*5+k)*4;s+=g(125+i*92,740+j*84+y,.8,C(0,-20,18,on?MU:'#6B2A3C',5)+P('M-28 34Q-28 2 0 2Q28 2 28 34Z',on?RE:'#6B2A3C',5))}
+ s+=T(540,300,56,'PERDERAM DINHEIRO EM GOLPE',{f:MU,k:14})+T(540,480,164,v+' MILHÕES',{k:30});return s+T(540,625,38,'Datafolha / Fórum Bras. de Segurança Pública, 2026',{n:1,k:8,f:CR})},
+cta(t,d,w){let s=bg(MU)+rays(t,'#FFD77A',540,1010,14,.7);const a=w[1],p=eo(pr(t,a,.35));
+ s+=rosa(540,1060,1.25,t,{m:t>a?'choque':'feliz'});
+ if(t<a){const q=(t%1.6)/1.6;s+=g(mix(-100,1180,q),mix(1300,640,q)+S(t*5)*30,1.3,P('M-90 0L100 -70L30 80L0 24Z','#fff',10)+P('M100 -70L0 24','none',8),0)}
+ else s+=g(540,1030,mix(3,1,p),`<g fill="none" stroke="${RE}" stroke-width="24"><circle r="300"/><circle r="190"/><path d="M-390 0H-230M230 0H390M0 -390V-230M0 230V390"/></g>`,t*20,p);
+ return s+(t<a?titulo('MANDA PRA PESSOA','MAIS HONESTA',t,.1):g(540,400,pop(t,a),T(0,0,160,'ELA É O ALVO',{f:'#fff',k:32}))+g(540,1500,pop(t,a+.7),R(-380,-80,760,160,80,RE,12)+T(0,32,92,'SEGUE O PERFIL',{k:0})))}
+};
+const bg2=f=>`<rect x="-272" y="-532" width="544" height="1064" fill="${f}"/>`;
+const hist='neide msg chave honesta golpe banco med dobro porque'.split(' '),alta={RS:1};
+function legenda(t,c){if(c.n=='golpe'||c.n=='gancho')return'';const f=c.f.find(f=>t>=f.a&&t<f.b+.06);if(!f)return'';
+ const L=[[]];let n=0;for(const w of f.w){if(n+w[1].length>19){L.push([]);n=0}L.at(-1).push(w);n+=w[1].length+1}
+ let k=L.findIndex(l=>t<l.at(-1)[0]);const i=Math.max(0,L.findLastIndex(l=>t>=l[0][0]));const l=L[i],at=l.findLast(w=>t>=w[0]);
+ const y=c.n=='cta'&&t>c.f[1].a?1640:1620,p=.92+.08*eo(pr(t,l[0][0],.12));
+ return g(520,y-110,p,`<text font-family="N" font-size="66" text-anchor="middle" stroke="${K}" stroke-width="20" stroke-linejoin="round" paint-order="stroke">${l.map(w=>`<tspan fill="${w==at?'#FFE14D':'#fff'}">${w[1]}</tspan>`).join(' ')}</text>`)}
+let TL;function init(x){TL=x}
+function seek(t){const c=TL.findLast(c=>t>=c.a)||TL[0],u=t-c.a;let s=F[c.n](u,c.b-c.a,c.f.map(f=>f.a-c.a));
+ const i=TL.indexOf(c),z=i?1+.05*(1-eo(pr(u,0,.22))):1;
+ s=`<g transform="translate(540 960) scale(${z}) translate(-540 -960)">${s}</g>`;
+ if(i&&u<.1&&c.n!='virada')s+=`<rect width="1080" height="1920" fill="#fff" opacity="${.35*(1-u/.1)}"/>`;
+ if(hist.includes(c.n))s+=R(40,130,350,50,25,K,0)+T(215,165,28,'HISTÓRIA ILUSTRATIVA',{n:1,k:0});
+ document.getElementById('r').innerHTML=`<svg width="1080" height="1920" viewBox="0 0 1080 1920">${s}${legenda(t,c)}</svg>`}
+</script>
