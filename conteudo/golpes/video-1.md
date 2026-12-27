@@ -1,6 +1,6 @@
-# Vídeo 1 · O golpe do Pix errado (v2: 71 s) · AGUARDANDO APROVAÇÃO
+# Vídeo 1 · O golpe do Pix errado (v3: 75 s) · AGUARDANDO APROVAÇÃO
 
-Arquivo atual: `video-1-pix-errado-v2.mp4` · 1080x1920 · vozes Kokoro: narrador pm_alex, golpista pm_santa (a v1 usa pf_dora) · trilha feita aqui
+Arquivo atual: `video-1-pix-errado-v3.mp4` · 1080x1920 · voz gerada pelo Felipe no Muse (Meta); v1 e v2 usam a Kokoro · trilha feita aqui
 
 ## Ganchos avaliados
 1. **"Caiu R$ 800 na sua conta? NÃO devolve ainda!"** (escolhido: número, situação do espectador e a ratoeira que dispara aos 2 s)
@@ -39,4 +39,7 @@ História ilustrativa. Orientação: Banco Central e Febraban.
 - 26 milhões: https://www.cnnbrasil.com.br/nacional/brasil/datafolha-40-dos-brasileiros-sofreram-com-violencia-ou-crimes/
 
 ## Refazer
-Na pasta `video-1-fonte`: `voz.py <pasta kokoro> pm_alex` → `som.py` → `render.js` → ffmpeg.
+Na pasta `video-1-fonte`: `voz_muse.py` → `som.py` → `render.js` → ffmpeg.
+
+## Pendente da voz
+Conferir nos termos do Muse/Meta se o áudio pode ser usado em vídeo monetizado.

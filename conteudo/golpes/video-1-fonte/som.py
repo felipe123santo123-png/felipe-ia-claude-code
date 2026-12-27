@@ -33,7 +33,7 @@ a=F('honesta',1)
 for i in range(4):ad(x,a+i*.17,pz(96,.06),.2)
 ad(x,a+1.45,wh(.6),.7);ad(x,gp+.42,boom(),.9);ad(x,gp+.4,snap(),.35)
 ad(x,F('med',2),boom(),.5);ad(x,F('dobro',0)+1.1,boom(),.45);ad(x,F('dobro',1)+.45,boom(),.7);ad(x,F('dobro',1)+.45,snap(),.3)
-ad(x,F('porque',1),pz(50,.5),.5);ad(x,vt+.1,ding(79),.25);ad(x,c['p2']['a']+1.75,ding(88),.3);ad(x,c['p3']['a']+1.15,snap(),.3);ad(x,c['p3']['a']+1.27,snap(),.4);ad(x,F('cta',1),boom(),.7)
+ad(x,F('porque',1),pz(50,.5),.5);ad(x,vt+.1,ding(79),.25);ad(x,F('p2',1)-.4,ding(88),.3);ad(x,c['p3']['a']+1.15,snap(),.3);ad(x,c['p3']['a']+1.27,snap(),.4);ad(x,F('cta',1),boom(),.7)
 v,s0=sf.read('narracao.wav');v=np.interp(np.arange(N)/sr,np.arange(len(v))/s0,v);v=v/np.abs(v).max()
 e=np.convolve(np.abs(v),np.ones(int(.12*sr))/int(.12*sr),'same') if 0 else None
 from scipy.ndimage import uniform_filter1d

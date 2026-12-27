@@ -110,7 +110,7 @@ passo(n,t,f){return bg(f)+rays(t,'#fff',540,1000,14,.14)+g(170,360,pop(t,-.05,.3
 p1(t,d,w){let s=F.passo('1',t,TE)+T(620,312,60,'ABRE O',{f:MU,k:16})+g(620,460,pop(t,.1),T(0,0,150,'EXTRATO'));
  s+=phone(540,1010,.92,bg2('#fff')+T(0,-400,64,'Extrato',{k:0,f:K})+['Mercado|- R$ 54','Ônibus|- R$ 9','Pix recebido|+ R$ 800','Farmácia|- R$ 32'].map((l,i)=>{const[a,b]=l.split('|'),h=i==2&&t>1.1;return R(-240,-340+i*150,480,126,20,h?'#CFF3D8':'#EEF1F8',h?7:0)+T(-215,-262+i*150,40,a,{n:1,k:0,f:K,a:'start'})+T(215,-260+i*150,48,b,{k:0,f:i==2?TE:K,a:'end'})}).join(''));
  return s+lupa(mix(900,690,io(pr(t,.2,.9)))+S(t*4)*10,mix(700,1030,io(pr(t,.2,.9))),1.15)},
-p2(t,d,w){const tp=1.75,k=t>tp&&t<tp+.18?.9:1;let s=F.passo('2',t,'#2D6CB5')+T(620,312,60,'TOCA EM',{f:MU,k:16})+g(650,460,pop(t,.9),T(0,0,124,'DEVOLVER'));
+p2(t,d,w){const tp=w[1]-.4,k=t>tp&&t<tp+.18?.9:1;let s=F.passo('2',t,'#2D6CB5')+T(620,312,60,'TOCA EM',{f:MU,k:16})+g(650,460,pop(t,.9),T(0,0,124,'DEVOLVER'));
  s+=phone(540,1010,.92,bg2('#fff')+T(0,-390,60,'Pix recebido',{k:0,f:K})+T(0,-250,130,'R$ 800',{k:0,f:TE})+T(0,-170,40,'de: Desconhecido',{n:1,k:0,f:'#6B6574'})+g(0,40,k*(1+.03*S(t*8)),R(-220,-80,440,160,44,t>tp?TE:RE,8)+T(0,28,84,t>tp?'FEITO':'DEVOLVER',{k:0})));
  if(t<w[1])s+=mao(mix(960,640,eo(pr(t,.6,.8))),mix(1800,1230,eo(pr(t,.6,.8)))+(k<1?-14:0),1.05,-14);
  else{const p=(t-w[1])/1.5;s+=nota(540,mix(1200,560,io(cl(p))),.95,S(t*6)*4,'R$ 800')+g(540,1330,pop(t,w[1]),R(-400,-70,800,130,30,CR,10)+T(0,20,66,'VOLTA PRA CONTA CERTA',{k:0,f:K}))}
