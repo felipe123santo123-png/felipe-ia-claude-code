@@ -1,6 +1,7 @@
-# Curiosidades 1 · 11 dias sem dormir (63,5 s) · AGUARDANDO APROVAÇÃO E VOZ FINAL
+# Curiosidades 1 · 11 dias sem dormir (71 s) · AGENDADO 27/12/2026 19:30 no @sorrisovale10
 
-Arquivo: `video-1-11-dias-sem-dormir.mp4` · voz provisória (Kokoro pm_alex)
+Arquivo: `video-1-11-dias-sem-dormir-v2.mp4` · voz do Muse (Meta) gerada pelo Felipe · post no Zernio: 6b3145e56360c7798a854a1f
+Antes de monetizar: conferir nos termos do Muse se o uso comercial é permitido.
 
 ## Por que este nicho
 Curiosidade absurda e verdadeira, explicada com boneco palito e humor.
@@ -36,4 +37,4 @@ Ele só queria uma nota boa na feira de ciências. 😵 Manda pra quem tá acord
 #curiosidades #sono #vocesabia #ciencia #historiareal
 
 ## Refazer
-Em `video-1-fonte`: `voz.py <pasta kokoro>` → `som.py` → `render.js` → ffmpeg.
+Em `video-1-fonte`: `voz_muse.py` → `som.py` → `render.js` → ffmpeg.
