@@ -130,7 +130,7 @@ cta(t,d,w){let s=bg(MU)+rays(t,'#FFD77A',540,1010,14,.7);const a=w[1],p=eo(pr(t,
 };
 const bg2=f=>`<rect x="-272" y="-532" width="544" height="1064" fill="${f}"/>`;
 const hist='neide msg chave honesta golpe banco med dobro porque'.split(' '),alta={RS:1};
-function legenda(t,c){if(c.n=='golpe'||c.n=='gancho')return'';const f=c.f.find(f=>t>=f.a&&t<f.b+.06);if(!f)return'';
+function legenda(t,c){if(c.n=='golpe'||c.n=='gancho')return'';const f=c.f.find(f=>t>=f.a&&t<f.b+.06);if(!f||(c.n=='cta'&&f==c.f[1]))return'';
  const L=[[]];let n=0;for(const w of f.w){if(n+w[1].length>19){L.push([]);n=0}L.at(-1).push(w);n+=w[1].length+1}
  let k=L.findIndex(l=>t<l.at(-1)[0]);const i=Math.max(0,L.findLastIndex(l=>t>=l[0][0]));const l=L[i],at=l.findLast(w=>t>=w[0]);
  const y=c.n=='cta'&&t>c.f[1].a?1640:1620,p=.92+.08*eo(pr(t,l[0][0],.12));
