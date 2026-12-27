@@ -1,6 +1,6 @@
-# Vídeo 1 · O golpe do Pix errado (73,5 s) · AGUARDANDO APROVAÇÃO
+# Vídeo 1 · O golpe do Pix errado (v2: 71 s) · AGUARDANDO APROVAÇÃO
 
-Arquivo: `video-1-pix-errado.mp4` · 1080x1920 · voz Kokoro pf_dora (a MAI_03 não está disponível) · trilha feita aqui
+Arquivo atual: `video-1-pix-errado-v2.mp4` · 1080x1920 · vozes Kokoro: narrador pm_alex, golpista pm_santa (a v1 usa pf_dora) · trilha feita aqui
 
 ## Ganchos avaliados
 1. **"Caiu R$ 800 na sua conta? NÃO devolve ainda!"** (escolhido: número, situação do espectador e a ratoeira que dispara aos 2 s)
@@ -11,7 +11,7 @@ Arquivo: `video-1-pix-errado.mp4` · 1080x1920 · voz Kokoro pf_dora (a MAI_03 n
 | Cena | Fala | Tela |
 |---|---|---|
 | Gancho | Caiu oitocentos reais na sua conta? Não devolve ainda! | Contador até R$ 800 numa ratoeira, que dispara |
-| Rosa | Essa é a Dona Rosa. O celular apita: Pix de oitocentos reais, de um desconhecido. | Celular vibra |
+| Rosa | Essa é a Dona Rosa. O celular toca: Pix de oitocentos reais, de um desconhecido. | Celular vibra |
 | Mensagem | Um minuto depois, chega mensagem. Moça, mandei errado! É o dinheiro do remédio da minha mãe. | Conversa; golpista espia |
 | Pista | E junto, uma chave Pix pra devolver. Guarda esse detalhe da chave. | Lupa na chave |
 | Honesta | A Dona Rosa é honesta. Digita a chave, manda os oitocentos, e fica de consciência limpa. | Auréola, dinheiro voa |
@@ -22,7 +22,7 @@ Arquivo: `video-1-pix-errado.mp4` · 1080x1920 · voz Kokoro pf_dora (a MAI_03 n
 | Explicação | E a chave? Era de outra conta. Pro sistema, ela não devolveu nada. Ela fez um Pix novo. | Conta 1 e conta 2 |
 | Passos | Então, faz assim. Um: confere no extrato se o dinheiro caiu mesmo. Dois: abre aquele Pix, e toca em devolver. O dinheiro volta pra conta de onde saiu. Três: nunca faz um Pix novo, pra chave que te mandarem. | 1, 2, 3 |
 | Já caiu | Já caiu? Chama o seu banco e pede o MED. O prazo é de até oitenta dias. | Calendário 80 |
-| Dado | Cerca de vinte e seis milhões de brasileiros perderam dinheiro em golpe por internet ou celular, em um ano. | 26 MILHÕES + fonte |
+| Dado | São cerca de vinte e seis milhões de brasileiros, que perderam dinheiro em golpe por internet ou celular, em um ano. | 26 MILHÕES + fonte |
 | Final | Manda esse vídeo pra pessoa mais honesta que você conhece. Ela é o alvo. | Alvo na Rosa, SEGUE O PERFIL |
 
 ## Legenda
@@ -39,4 +39,4 @@ História ilustrativa. Orientação: Banco Central e Febraban.
 - 26 milhões: https://www.cnnbrasil.com.br/nacional/brasil/datafolha-40-dos-brasileiros-sofreram-com-violencia-ou-crimes/
 
 ## Refazer
-Na pasta `video-1-fonte`: `voz.py <pasta kokoro> 1.14` → `som.py` → `render.js` → ffmpeg.
+Na pasta `video-1-fonte`: `voz.py <pasta kokoro> pm_alex` → `som.py` → `render.js` → ffmpeg.
