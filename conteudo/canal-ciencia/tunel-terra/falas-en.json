@@ -1,0 +1,194 @@
+{
+"seg": [
+[
+0.0,
+4.11,
+"Imagine a hole that goes straight through the Earth, from one side to the other."
+],
+[
+4.66,
+6.09,
+"What happens if you jump in?"
+],
+[
+6.59,
+8.04,
+"You fall, and fall,"
+],
+[
+8.36,
+10.9,
+"and come out the far side in 38 minutes."
+],
+[
+11.38,
+11.92,
+"No engine."
+],
+[
+12.25,
+13.08,
+"Just gravity."
+],
+[
+13.8,
+14.5,
+"Here's how it works."
+],
+[
+15.02,
+19.64,
+"Gravity pulls you toward the center of the Earth. So every second, you fall faster."
+],
+[
+20.43,
+21.11,
+"Ten minutes in,"
+],
+[
+21.46,
+25.91,
+"you're deep inside the hot mantle, at 21,000 kilometers per hour."
+],
+[
+26.59,
+27.79,
+"But the deeper you go,"
+],
+[
+28.15,
+30.92,
+"the more of the planet is above you, pulling you back up."
+],
+[
+31.54,
+33.01,
+"And at the exact center,"
+],
+[
+33.47,
+37.65,
+"every side pulls the same. It all cancels out. Gravity is zero."
+],
+[
+38.24,
+39.46,
+"So do you stop there?"
+],
+[
+39.99,
+40.2,
+"No."
+],
+[
+40.65,
+43.51,
+"You're at top speed, and nothing is there to brake you."
+],
+[
+44.06,
+45.64,
+"You shoot right past the center."
+],
+[
+46.11,
+49.71,
+"Now gravity is behind you, slowing you down, little by little."
+],
+[
+50.22,
+51.59,
+"Until, at the far side,"
+],
+[
+51.95,
+54.99,
+"your speed hits zero, exactly at the surface."
+],
+[
+55.52,
+58.18,
+"Grab the edge, or you'll fall all the way back."
+],
+[
+58.86,
+59.64,
+"Could we build it?"
+],
+[
+60.09,
+61.13,
+"Not even close."
+],
+[
+61.57,
+64.09,
+"The center is over 5,000 degrees."
+],
+[
+64.49,
+66.58,
+"And the deepest hole we ever dug?"
+],
+[
+66.99,
+71.1,
+"Just 12 kilometers. Out of 12,742."
+]
+],
+"par": [
+[
+0.0,
+6.09
+],
+[
+6.59,
+10.9
+],
+[
+11.38,
+14.5
+],
+[
+15.02,
+19.64
+],
+[
+20.43,
+25.91
+],
+[
+26.59,
+30.92
+],
+[
+31.54,
+37.65
+],
+[
+38.24,
+43.51
+],
+[
+44.06,
+49.71
+],
+[
+50.22,
+58.18
+],
+[
+58.86,
+64.09
+],
+[
+64.49,
+71.1
+]
+],
+"ev": {
+"zero": 36.7,
+"grau": 62.2,
+"fim": 69.0
+}
+}

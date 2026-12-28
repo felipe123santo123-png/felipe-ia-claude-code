@@ -1,0 +1,219 @@
+{
+"seg": [
+[
+0.0,
+4.5,
+"Imagina um buraco que atravessa a Terra inteira, de um lado até o outro."
+],
+[
+5.03,
+7.0,
+"O que acontece se você pular dentro?"
+],
+[
+7.44,
+8.62,
+"Você cai, cai,"
+],
+[
+8.92,
+11.55,
+"e sai do outro lado em 38 minutos."
+],
+[
+11.98,
+14.15,
+"Sem motor. Só com a gravidade."
+],
+[
+14.69,
+15.45,
+"Olha como funciona."
+],
+[
+15.99,
+18.45,
+"A gravidade te puxa pro centro da Terra."
+],
+[
+18.88,
+21.53,
+"Então, a cada segundo, você cai mais rápido."
+],
+[
+22.05,
+24.91,
+"Em dez minutos, você já está no manto quente,"
+],
+[
+25.2,
+27.36,
+"a 21 mil quilômetros por hora."
+],
+[
+27.89,
+29.53,
+"Só que quanto mais fundo,"
+],
+[
+29.9,
+33.38,
+"mais planeta fica em cima de você, te puxando de volta."
+],
+[
+33.93,
+34.93,
+"E bem no centro,"
+],
+[
+35.4,
+37.1,
+"todos os lados puxam igual."
+],
+[
+37.62,
+38.42,
+"Tudo se anula."
+],
+[
+38.78,
+39.91,
+"A gravidade é zero."
+],
+[
+40.46,
+41.55,
+"Então você para ali?"
+],
+[
+41.92,
+42.25,
+"Não."
+],
+[
+42.71,
+44.35,
+"Você está na velocidade máxima,"
+],
+[
+44.68,
+46.27,
+"e não tem nada pra te frear."
+],
+[
+46.81,
+48.61,
+"Você passa direto pelo centro."
+],
+[
+49.04,
+51.43,
+"Agora a gravidade fica atrás de você,"
+],
+[
+51.75,
+53.24,
+"e te freia aos poucos."
+],
+[
+53.69,
+55.13,
+"Até que, do outro lado,"
+],
+[
+55.46,
+58.1,
+"a velocidade chega a zero, bem na superfície."
+],
+[
+58.56,
+61.48,
+"Segura na borda, ou você cai tudo de volta."
+],
+[
+62.05,
+62.82,
+"Dá pra construir?"
+],
+[
+63.25,
+64.45,
+"Nem perto disso."
+],
+[
+64.86,
+67.16,
+"O centro passa de 5 mil graus."
+],
+[
+67.69,
+70.08,
+"E o buraco mais fundo que a gente já cavou?"
+],
+[
+70.53,
+72.02,
+"Só 12 quilômetros."
+],
+[
+72.35,
+74.95,
+"De 12.742."
+]
+],
+"par": [
+[
+0.0,
+7.0
+],
+[
+7.44,
+11.55
+],
+[
+11.98,
+15.45
+],
+[
+15.99,
+21.53
+],
+[
+22.05,
+27.36
+],
+[
+27.89,
+33.38
+],
+[
+33.93,
+39.91
+],
+[
+40.46,
+46.27
+],
+[
+46.81,
+53.24
+],
+[
+53.69,
+61.48
+],
+[
+62.05,
+67.16
+],
+[
+67.69,
+74.95
+]
+],
+"ev": {
+"zero": 38.7,
+"grau": 65.3,
+"fim": 72.35
+}
+}
