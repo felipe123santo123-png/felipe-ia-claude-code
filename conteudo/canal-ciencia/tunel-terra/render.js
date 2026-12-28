@@ -1,6 +1,6 @@
 // node render.js <tl.json> <saida> prova|full [quadro inicial]
 const {chromium}=require('playwright'),fs=require('fs');(async()=>{const[,,tl,out,mode,ini=0]=process.argv;if(!+ini)fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});const TL=JSON.parse(fs.readFileSync(tl)),F=JSON.parse(fs.readFileSync(__dirname+'/fisica.json'));
-const n=x=>String(x).padStart(5,'0'),B=i=>i?TL.c[i][0]-.1:0;let ts;
-if(mode=='prova'){ts=[0,.8,1.2,1.3,1.4,1.5,1.75,3,4];for(let i=1;i<11;i++){const e=i<10?B(i+1):TL.D;for(const u of(i==8?[.08,.2,.35,.55,.9]:i==5||i==10?[.2,.55,.92]:[.25,.85]))ts.push(B(i)+(e-B(i))*u)}ts=ts.map((t,i)=>[t,n(i)])}else ts=Array.from({length:Math.floor(TL.D*30)},(_,f)=>[f/30,n(f)]).slice(+ini);
+const n=x=>String(x).padStart(5,'0'),B=i=>TL.c[i][0]-.1;let ts;
+if(mode=='prova'){ts=[0,.08,.17,.22,.3,.4,.5,.62,.71,.76,.95].map(u=>TL.I[1]*u).concat([.1,.9,1.5,2.6,3.6].map(q=>B(0)+q));for(let i=1;i<11;i++){const e=i<10?B(i+1):TL.D;for(const u of(i==8?[.08,.2,.35,.55,.9]:i==5||i==10?[.2,.55,.92]:[.25,.85]))ts.push(B(i)+(e-B(i))*u)}ts=ts.map((t,i)=>[t,n(i)])}else ts=Array.from({length:Math.floor(TL.D*30)},(_,f)=>[f/30,n(f)]).slice(+ini);
 const P=mode=='prova'?2:4;await Promise.all(Array.from({length:P},async(_,w)=>{const b=await chromium.launch({args:['--allow-file-access-from-files']}),p=await b.newPage();p.on('pageerror',e=>console.log('ERRO',e.message));await p.goto('file://'+__dirname+'/index.html');await p.evaluate(([a,f])=>init(a,f),[TL,F]);
 for(let i=w;i<ts.length;i+=P){const d=await p.evaluate(t=>{seek(t);return document.getElementById('c').toDataURL('image/jpeg',.94)},ts[i][0]);fs.writeFileSync(`${out}/${ts[i][1]}.jpg`,Buffer.from(d.split(',')[1],'base64'))}await b.close()}))})()
