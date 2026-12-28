@@ -1,5 +1,5 @@
 # Reel 5 · Conversa com o RH (15,5 s, humor, sem voz)
-Status: rascunho para o Felipe ver. NADA agendado.
+Status: publicado em 28/12, a pedido do Felipe (Zernio 6b32e8b15c69504ffedb9598).
 
 ## Legenda
 "Isso é um boleto" 💀
