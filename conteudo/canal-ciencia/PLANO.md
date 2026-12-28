@@ -20,16 +20,25 @@ Views no feed de Shorts não contam como horas.
 - Depois de 20 a 30 Shorts, repetir só os temas com melhor retenção.
 
 ## Primeiros temas (conferir cada fato na fonte antes de gravar)
-1. A luz em tempo real (pronto)
-2. Uma queda em cada planeta, lado a lado
-3. O tamanho real do Sistema Solar
-4. Quanto você pesaria em cada planeta
-5. Até onde já cavamos na Terra
-6. O fundo do mar em escala
-7. Velocidades: do caracol à sonda mais rápida
+1. Um túnel atravessando a Terra (pronto, é o de estreia: `tunel-terra-*.mp4`)
+2. A luz em tempo real (reprovado pelo Felipe: muitos números e pouca explicação; refazer)
+3. Uma queda em cada planeta, lado a lado
+4. O tamanho real do Sistema Solar
+5. Quanto você pesaria em cada planeta
+6. Como sabemos o que há dentro da Terra
+7. O fundo do mar em escala
+8. Velocidades: do caracol à sonda mais rápida
 Primeiro longo: "A viagem da luz: da Terra à estrela mais próxima".
 
-## Publicação do vídeo 1
+## Padrão de roteiro (pedido do Felipe)
+Uma pergunta só por vídeo. Ação no primeiro quadro, resposta curta no gancho, depois explicação passo a passo, uma ideia por cena, e um fato surpreendente no fim.
+
+## Publicação do vídeo de estreia (túnel)
+EN: **What If You Jumped Into a Hole Through the Earth?** / You'd come out the other side in 38 minutes. Assumes a pole-to-pole tunnel with no air. #science #space #shorts
+PT: **E se você pulasse num buraco que atravessa a Terra?** / Você sairia do outro lado em 38 minutos. Considera um túnel de polo a polo, sem ar. #ciência #curiosidades #shorts
+Fontes: tempo de 38 min 11 s em https://arxiv.org/abs/1308.1342 (a simulação em `tunel-terra/fisica.py` deu o mesmo valor); buraco de 12.262 m: poço de Kola, https://www.guinnessworldrecords.com/world-records/66177-deepest-penetration-into-the-earths-crust
+
+## Publicação do vídeo da luz
 EN: **Light Speed in REAL TIME** / Voyager 1 is now one light-day away. How far is that? Sources: NASA. #space #science #shorts
 PT: **A velocidade da luz em TEMPO REAL** / A Voyager 1 está a um dia-luz da Terra. Fonte: NASA. #espaço #ciência #shorts
 Público: "não é conteúdo para crianças" (feito para público geral).
