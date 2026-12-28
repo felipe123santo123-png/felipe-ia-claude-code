@@ -15,10 +15,11 @@ const corre=(t,k)=>{const a=S(t*17+k)*48;return{pl:a,pl2:a-30,pr:-a,pr2:-a-30,bl
 const F={
 h1(t,d,w,W){const G=W('galinha'),k=t>=G-.05;
  if(k){const p=eo(pr(t,G-.05,.18));return deserto(YE)+emu(420,2640,mix(1.6,3.1,p),t,{bico:S(t*24)>0,brav:1,ex:9,n:S(t*8)*5})+g(540,330,pop(t,G-.05,.22),T(0,0,178,'GALINHA',{f:RE,k:30})+T(0,170,178,'GIGANTE',{f:RE,k:30}),-3+S(t*40)*.8)}
+ const P2=W('perdeu')-.05;if(t>=P2){const q=t-P2;return deserto(RE)+emu(180+q*60,2150,2.1,t,{bico:S(t*26)>0,brav:1,ex:9,n:10+S(t*16)*6})+g(760,1130,2.5+q*.12,cab(t,{cap:1,m:'grita',nb:1,ex:-1,ey:-.2}),S(t*34)*5)+g(540,370,pop(t,P2,.18),T(0,0,235,'PERDEU',{f:YE,k:30,kc:K}),S(t*44)*1.3)+(t>W('guerra')-.05?rot('A GUERRA',t,W('guerra')-.05,{y:560,s:165,f:'#fff',kc:K,k:26}):'')}
  let s=deserto();const z=S(t*3)*30;s+=po(200,1680,t,6);
  s+=emu(330+z,1700,1.35,t,{run:1,bico:S(t*20)>0,brav:1,n:22})+emu(20-z,1700,1,t,{run:1,f:2,bico:1,n:14});
  s+=sol(790+z*.6,1255,1.5,t,{m:'grita',nb:1,ex:-1,inc:12,p:corre(t,0)});
- return s+g(540,370,1,marca(0,-150,900,200)+T(0,8,150,t<W('perdeu')?'UM EXÉRCITO':'PERDEU',{f:t<W('perdeu')?K:RE}),-3)+(t>W('guerra')-.05?rot('A GUERRA',t,W('guerra')-.05,{y:590,s:150,f:K}):'')},
+ return s+g(540,400,1,marca(0,-175,960,330)+T(0,-20,150,'EXÉRCITO')+T(0,118,128,'X GALINHA',{f:RE}),-3)},
 h2(t,d,w){const f=S(t*70)>0;let s=deserto(RE);s+=sol(250,1190,1.7,t,{m:'feliz',nb:1,rc:f?-5:3,p:{bl:60,bl2:85,br:75,br2:95}})+mg(520+(f?-14:8),1310,1.45,{fogo:f});
  for(let i=0;i<6;i++){const p=(t*2.4+i/6)%1;s+=g(560-p*260,1180-S(p*3.1)*330,1,R(-11,-26,22,52,8,YE,6),p*700)}
  return s+g(540,480,pop(t,.02,.2),T(0,0,205,'TINHAM',{f:'#fff',k:24,kc:K})+T(0,170,132,'METRALHADORA',{f:YE,k:24,kc:K}),S(t*60)*1.4)},
@@ -49,12 +50,12 @@ cam(t,d,w){const v=t>w[1]-.05;if(!v)return`<rect x="-60" y="-60" width="1200" he
  if(b)for(let i=0;i<7;i++){const p=(t*3+i/7)%1,a=-.2-(i*1.3)%2.6;s+=P(`M${560+CO(a)*p*800} ${1120+S(a)*p*800}l${CO(a)*70} ${S(a)*70}`,'none',14,RE)}
  s+=emu(960+S(t*2)*30,1700,.95,t,{run:1,ex:-8,bico:S(t*9)>0,f:1});
  return s+rot(b?'ERROU TUDO':'NO CAMINHÃO!',t,b?w[2]:w[1],{y:450,s:138,f:b?RE:K,k:20})},
-res(t,d,w){const i=t>w[2]-.05?2:t>w[1]-.05?1:0;
+res(t,d,w,W){const M=W('contas')-.25;if(t>M){return deserto('#CFE3FF')+sol(540,1150,2,t,{m:'feliz',nb:1,brav:1,ex:S(t*5)*.8,p:{bl:-70,bl2:120,br:70,br2:-120}})+g(540,1330,pop(t,M),R(-250,-150,500,270,16,'#fff',12)+T(0,-30,92,'986 EMUS',{f:K})+T(0,78,92,'(CONFIA)',{f:RE}),-4+S(t*9)*2)+rot('DISSE O MAJOR',t,M,{y:470,s:140,k:22})}const i=t>w[2]-.05?2:t>w[1]-.05?1:0;
  if(!i)return`<rect x="-60" y="-60" width="1200" height="2040" fill="${NI}"/>`+g(540,1050,mix(1.8,1,eo(pr(t,0,.16))),T(0,0,190,'RESULTADO?',{f:'#fff'}).replace('font-size="190"','font-size="165"'),-3);
  if(i==1){const n=Math.round(9860*eo(pr(t,w[1],.9)));let s=papel();for(let j=0;j<46;j++){const p=ei(pr(t,w[1]+j*.02,.35));if(p)s+=g(90+(j*173)%910,mix(-90,1690-Math.floor(j/10)*62,p),1.7,R(-11,-26,22,52,8,YE,6),j*53)}return s+sol(540,1150,1.5,t,{m:'onda',nb:1,ex:S(t*6)*.6})+g(540,440,1,T(0,0,260,n.toLocaleString('pt-BR'),{f:RE,k:26})+T(0,130,104,'BALAS GASTAS',{k:16}))}
  let s=papel();for(let j=0;j<10;j++)s+=g(130+(j%5)*105,960+Math.floor(j/5)*230,pop(t,w[2]+j*.07,.2),R(-22,-74,44,120,20,YE,10)+R(-22,20,44,34,4,'#C98A3C',9));
  s+=T(690,1150,230,'=',{})+emu(860,1500,.95,t,{ex:8,bico:S(t*9)>0});
- return s+rot('10 BALAS',t,w[2],{y:430,s:190,f:RE,k:22})+rot('POR EMU',t,w[2]+.5,{y:600,s:150,k:20})+(t>w[2]+1.6?T(540,1700,62,'nas contas do próprio major',{g:1}):'')},
+ return s+rot('10 BALAS',t,w[2],{y:430,s:190,f:RE,k:22})+rot('POR EMU',t,w[2]+.5,{y:600,s:150,k:20})},
 fim(t,d,w){const v=t>w[1]-.05;if(!v){const p=pr(t,0,1.4);let s=deserto('#CFD6EA');for(let i=0;i<3;i++)s+=sol(mix(420,1250,ei(p))+i*170-170,1310,1.2,t,{m:'triste',d:.5,ex:.4,inc:10,p:{pl:26*S(t*8+i),pr:-26*S(t*8+i),bl:-8,bl2:0,br:8,br2:0}});return s+rot('FOI EMBORA',t,0,{y:480,s:160,k:22})}
  let s=deserto(YE);for(let i=0;i<20;i++)s+=g((i*157)%1080,(i*211+t*800)%1700,1,`<rect x="-12" y="-20" width="24" height="40" fill="${[RE,'#fff',BL,GR][i%4]}"/>`,t*300+i*40);
  for(const[i,x]of[[0,200],[1,860],[2,520]])s+=emu(x,1700-Math.abs(S(t*9+i))*70,i==2?1.55:1.1,t,{cap:i==2,bico:S(t*18+i)>0,dir:i==1?-1:1,f:i});

@@ -31,7 +31,7 @@ while t<D:
 for i in tl:
     for j in i['f'][(1 if i is tl[0] else 0):]:ad(x,j['a']-.1,wh(.22),.4)
 ad(x,.02,honk(66),.35);ad(x,.35,honk(63),.3);ad(x,W('h1','perdeu'),boom(),.7);ad(x,W('h1','galinha'),boom(),.9);ad(x,W('h1','galinha')+.15,honk(57),.45)
-raj(A('h2')+.05,A('h2')+1.35,.3);ad(x,W('inv','1932'),boom(),.6)
+ad(x,W('res','contas')-.25,boom(),.6);raj(A('h2')+.05,A('h2')+1.35,.3);ad(x,W('inv','1932'),boom(),.6)
 for i in range(6):ad(x,F('inv',1)+.2+i*.3,honk(60+i%3*3),.16)
 for i in range(6):ad(x,W('inv','acabam')+.15+i*.2,tic(),.6)
 ad(x,W('gov','duas'),boom(),.5);ad(x,W('gov','duas')+.15,boom(),.4)

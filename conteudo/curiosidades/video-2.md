@@ -1,6 +1,6 @@
-# Curiosidades 2 · Guerra dos emus (46 s) · AGUARDANDO APROVAÇÃO
+# Curiosidades 2 · Guerra dos emus (41 s) · AGENDADO 28/12/2026 19:30 no @sorrisovale10
 
-Arquivo: `video-2-guerra-dos-emus.mp4` · voz do Muse gerada pelo Felipe
+Arquivo: `video-2-guerra-dos-emus-v2.mp4` · voz do Muse gerada pelo Felipe, acelerada 12% · post no Zernio: 6b3244b54857f995c45086c0
 
 ## O que mudou em relação ao vídeo 1
 Vídeo 1, com menos de 8 h no ar: 208 views, 12,65 s de tempo médio (os 12 vídeos antigos: 2,7 a 9,3 s), 17 curtidas, 0 comentários.
