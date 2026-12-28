@@ -1,5 +1,5 @@
 # Reel 4 · E-mail no currículo (19 s)
-Status: aprovado pelo Felipe e agendado para 28/12, 19h30 (Zernio 6b326f9879aca7cd37767cc9).
+Status: cancelado pelo Felipe em 28/12, antes de sair. Não publicar.
 
 ## Legenda
 Aquele e-mail de quando você tinha 13 anos ainda está no seu currículo?

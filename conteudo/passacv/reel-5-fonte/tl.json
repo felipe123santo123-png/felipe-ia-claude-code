@@ -1,0 +1,9 @@
+{"T":15.5,"cta":12.3,"m":[
+{"w":"r","x":"Bom dia! Me manda seu currículo?","d":-1,"t":0},
+{"w":"e","f":"curriculo_FINAL_<br>agora_vai_3.pdf","d":0.3,"t":1.2},
+{"w":"r","x":"Esse é de 2019 😅","d":2.0,"t":3.0},
+{"w":"e","x":"opa, arquivo errado","d":3.6,"t":4.4},
+{"w":"e","f":"curriculo_novo_<br>ESSE_SIM.pdf","d":4.6,"t":5.4,"del":9.6},
+{"w":"r","x":"Isso é um boleto","d":6.6,"t":7.6},
+{"w":"r","x":"vencido 👀","d":7.8,"t":8.7},
+{"w":"e","x":"posso mandar amanhã? 🙃","d":10.0,"t":11.0}]}
