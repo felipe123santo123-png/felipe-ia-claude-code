@@ -1,5 +1,5 @@
 # Reel 6 · Vaga de primeiro emprego (14,6 s, humor, sem voz)
-Status: rascunho, esperando o ok do Felipe. NADA agendado.
+Status: enviado em 29/12, com o ok do Felipe (Zernio 6b343dd2c6648fb067f97801).
 
 ## Legenda
 "Esse banco rende juros?" 🙃
