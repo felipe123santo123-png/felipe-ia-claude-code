@@ -1,0 +1,16 @@
+# Reel 6 · Vaga de primeiro emprego (14,6 s, humor, sem voz)
+Status: rascunho, esperando o ok do Felipe. NADA agendado.
+
+## Legenda
+"Esse banco rende juros?" 🙃
+
+Marca aquele amigo que já viu vaga de primeiro emprego pedindo experiência.
+
+E se você tá procurando: comenta TESTE e vê a nota estimada do seu currículo, grátis.
+
+Conversa fictícia. A nota não garante vaga nem entrevista. Só para maiores de 18.
+
+#primeiroemprego #vagasdeemprego #procurandoemprego #humor #curriculo
+
+## Primeiro comentário
+Qual foi a exigência mais sem noção que você já viu numa vaga? 😂

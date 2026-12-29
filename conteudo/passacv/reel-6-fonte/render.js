@@ -1,0 +1,10 @@
+// node render.js <tl.json> <saida> prova|full <parte> <partes>
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+(async()=>{const [,,tlf,out,mode,part=0,parts=1]=process.argv;fs.mkdirSync(out,{recursive:true});
+const TL=JSON.parse(fs.readFileSync(tlf));
+const b=await chromium.launch({args:['--allow-file-access-from-files']});const p=await b.newPage({viewport:{width:1080,height:1920}});
+p.on('pageerror',e=>console.log('ERRO',e.message));await p.goto('file://'+__dirname+'/index.html');await p.evaluate(a=>init(a),TL);
+const shot=(t,f)=>p.evaluate(t=>{seek(t);return new Promise(r=>requestAnimationFrame(r))},t).then(()=>p.screenshot({path:path.join(out,f),type:'jpeg',quality:93}));
+const T=TL.T;if(mode=='prova'){for(const t of [-1,0,1.6,2.6,4.3,5.6,7,8,9,11,13])await shot(t,`p${String(t<0?0:t+1).padStart(5,'0')}.jpg`)}
+else{const N=Math.round(T*30);for(let f=0;f<N;f++)if(f%parts==part)await shot(f/30+1e-4,String(f).padStart(5,'0')+'.jpg')}
+await b.close()})()
