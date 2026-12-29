@@ -1,6 +1,6 @@
-# Mistérios reais 1 · O homem que sumiu (52 s) · AGUARDANDO APROVAÇÃO E VOZ FINAL
+# Mistérios reais 1 · O homem que sumiu (47 s) · AGUARDANDO APROVAÇÃO
 
-Arquivo: `video-1-homem-que-sumiu.mp4` · voz provisória (Kokoro)
+Arquivo: `video-1-homem-que-sumiu-v2.mp4` · narração do Muse enviada pelo Felipe
 
 ## Por que este formato
 - Emus (ação e piada): 29% ainda assistindo aos 4 s. 11 dias (pergunta em aberto): 45%. São só dois vídeos.
@@ -18,4 +18,4 @@ Ele morreu na queda ou escapou rico? 👇 Caso real de 1971, nunca resolvido.
 #misterio #casoreal #historiareal #curiosidades #vocesabia
 
 ## Refazer
-Em `video-1-fonte`: `voz.py <pasta kokoro>` → `som.py` → `render.js` → ffmpeg.
+Em `video-1-fonte`: `montar.py` (corta a narração do Muse) → `som.py` → `render.js` → ffmpeg.
